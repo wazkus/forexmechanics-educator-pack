@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Selected training is not untouched evaluation</title>
+<desc id="desc">A 10 by 10 grid represents 100 training variations, with one selected at plus 0.40R mean. A separate held-out bar chart shows plus 1, minus 1, minus 1, plus 0.5 and minus 1R. Their total minus 1.5R divided by five gives an observed minus 0.30R mean. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D19"><dc:title>Selected training is not untouched evaluation</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D19"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D19 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Selected training is not untouched evaluation</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">A version is frozen before observing the five held-out net outcomes.</text>
+<text x="75" y="226" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">TRAINING: 100 VARIATIONS</text>
+<rect x="92" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="253" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="274" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="295" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="316" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="337" width="16" height="14" rx="0" fill="#087c83" stroke="none"/>
+<rect x="276" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="337" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="358" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="379" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="400" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="421" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="92" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="115" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="138" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="161" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="184" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="207" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="230" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="253" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="276" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<rect x="299" y="442" width="16" height="14" rx="0" fill="#d4dee5" stroke="none"/>
+<text x="365" y="322" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">selected</text>
+<text x="365" y="373" font-size="29" fill="#12304a" font-weight="700" text-anchor="start">+0.40R</text>
+<text x="365" y="413" font-size="29" fill="#12304a" font-weight="700" text-anchor="start">mean</text>
+<line x1="567" y1="235" x2="567" y2="510" stroke="#4d6272" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="567" y="218" font-size="22" fill="#4d6272" font-weight="700" text-anchor="middle">freeze</text>
+<text x="652" y="226" font-size="22" fill="#087c83" font-weight="700" text-anchor="start">HELD-OUT: 5 TRADES</text>
+<line x1="640" y1="359" x2="1123" y2="359" stroke="#12304a" stroke-width="2"/>
+<text x="621" y="367" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">0</text>
+<rect x="660" y="282" width="55" height="77" rx="0" fill="#087c83" stroke="none"/>
+<text x="687" y="266" font-size="23" fill="#087c83" font-weight="700" text-anchor="middle">+1R</text>
+<text x="687" y="490" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">1</text>
+<rect x="753" y="359" width="55" height="77" rx="0" fill="#a65d08" stroke="none"/>
+<text x="780" y="466" font-size="23" fill="#a65d08" font-weight="700" text-anchor="middle">-1R</text>
+<text x="780" y="490" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">2</text>
+<rect x="846" y="359" width="55" height="77" rx="0" fill="#a65d08" stroke="none"/>
+<text x="873" y="466" font-size="23" fill="#a65d08" font-weight="700" text-anchor="middle">-1R</text>
+<text x="873" y="490" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">3</text>
+<rect x="939" y="320.5" width="55" height="38.5" rx="0" fill="#087c83" stroke="none"/>
+<text x="966" y="304.5" font-size="23" fill="#087c83" font-weight="700" text-anchor="middle">+0.5R</text>
+<text x="966" y="490" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">4</text>
+<rect x="1032" y="359" width="55" height="77" rx="0" fill="#a65d08" stroke="none"/>
+<text x="1059" y="466" font-size="23" fill="#a65d08" font-weight="700" text-anchor="middle">-1R</text>
+<text x="1059" y="490" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">5</text>
+<text x="56" y="555" font-size="32" fill="#12304a" font-weight="700" text-anchor="start">Holdout: (1 − 1 − 1 + 0.5 − 1) ÷ 5 = −0.30R</text>
+<text x="56" y="596" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Five outcomes describe this sample; they do not establish a future edge.</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D19 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D19</text></g>
+</svg>

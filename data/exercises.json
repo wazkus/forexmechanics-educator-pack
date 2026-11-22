@@ -1,0 +1,495 @@
+[
+  {
+    "id": "E01",
+    "caseId": "jpy-position",
+    "title": "Sizing a yen pair for a euro account",
+    "objective": "Convert the pip value to the account currency and choose a tradable volume within a fixed risk budget.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. An account holds 10,000 EUR and permits a planned price-move risk of 1% of that balance on one USD/JPY position.",
+      "Use a 100,000 USD contract per lot, a pip size of 0.01 JPY per USD and a fixed conversion rate of 1 JPY = 0.006 EUR. The stop is 25 pips from entry.",
+      "The allowed volume step and minimum are both 0.01 lots. Spread, commission, slippage and all other additional costs are zero in this model.",
+      "Calculate the maximum allowed lot size. Apply the volume rule without exceeding the risk budget and show the units at each conversion."
+    ],
+    "decisionQuestion": "Which currency conversions and volume-rounding rule should you apply before submitting the position size?",
+    "answer": {
+      "numeric": 0.66,
+      "unit": "lots",
+      "working": [
+        "Budget = 10,000 × 1% = 100 EUR.",
+        "Pip value per lot = 100,000 × 0.01 = 1,000 JPY; 1,000 × 0.006 = 6 EUR.",
+        "Risk per lot = 25 × 6 = 150 EUR. Theoretical volume = 100 / 150 = 0.666666… lots.",
+        "Round down to 0.66 lots. Planned price-move loss = 0.66 × 150 = 99 EUR."
+      ]
+    },
+    "correctDecision": "Calculate the pip value in JPY, convert it to EUR, divide the EUR risk budget by the EUR loss per lot, and round the volume down to the allowed step.",
+    "explanation": [
+      "Pip size is a price increment; pip value is a monetary result. The account currency belongs in the final conversion.",
+      "A leverage setting does not change pip value at an unchanged contract and volume.",
+      "At 0.66 lots, the modelled loss at the stop is 99 EUR. Rounding to 0.67 lots raises it to 100.50 EUR.",
+      "Neither number is a guaranteed execution loss. Costs and adverse fills have deliberately been left out of this exercise."
+    ],
+    "commonMistake": "Treating every standard lot as 10 units of the account currency per pip, or rounding the calculated size up and exceeding the risk budget.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=jpy-position",
+    "toolLinks": [
+      {
+        "label": "Recalculate position size",
+        "href": "/tools/position-size-calculator/"
+      },
+      {
+        "label": "Check pip value",
+        "href": "/tools/pip-calculator/"
+      },
+      {
+        "label": "Study position sizing",
+        "href": "/risk-management/position-sizing/"
+      }
+    ],
+    "assumptions": [
+      "All numbers are synthetic. The supplied JPY-to-EUR rate is fixed for the exercise.",
+      "Linear 100,000-unit FX contract; 0.01 JPY pip; zero spread, slippage and commission."
+    ]
+  },
+  {
+    "id": "E02",
+    "caseId": "execution-costs",
+    "title": "Execution costs and net expectancy",
+    "objective": "Convert a pip cost into R and deduct an additional cost consistently from before-cost expectancy.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. A two-average trade model has a 45% win rate, an average gross winner of +1.8R and an average gross loser of -1R.",
+      "Define 1R as the monetary risk of a 5-pip adverse price move at the unchanged position size. An additional average execution cost of 1.5 pips applies to every trade, whether it wins or loses.",
+      "The reported winners and losers are before this cost. There are no other additional costs, and the supplied averages remain fixed for this arithmetic exercise.",
+      "Calculate net expectancy in R per trade. Include the sign of the result and show both gross expectancy and the cost expressed in R."
+    ],
+    "decisionQuestion": "How should this additional execution cost enter the expectancy calculation without being omitted or counted twice?",
+    "answer": {
+      "numeric": -0.04,
+      "unit": "R per trade",
+      "working": [
+        "Gross expectancy = 0.45 × 1.8 − 0.55 × 1 = 0.26R.",
+        "Additional cost = 1.5 / 5 = 0.30R per trade.",
+        "Net expectancy = 0.26 − 0.30 = −0.04R per trade."
+      ]
+    },
+    "correctDecision": "Convert the additional cost from pips to R and subtract it once from gross expectancy; it applies to winners and losers.",
+    "explanation": [
+      "A tight stop makes a fixed pip cost a larger fraction of R. Moving the stop can also change the strategy, its hit rate and its payoffs; the cost ratio alone cannot select a better stop.",
+      "For an already-net journal, deduct only costs that are genuinely additional to those outcomes.",
+      "The arithmetic changes from +0.26R gross to −0.04R net per trade under these fixed assumptions.",
+      "Changing discipline alone does not change this arithmetic. The assumed win rate, payoff distribution and measured cost would need a fresh, consistent assessment."
+    ],
+    "commonMistake": "Keeping gross expectancy as the final result, charging costs only to losing trades, or subtracting a cost from both the payoffs and expectancy.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=execution-costs",
+    "toolLinks": [
+      {
+        "label": "Stress execution costs",
+        "href": "/tools/trading-costs/"
+      },
+      {
+        "label": "Recalculate gross and net expectancy",
+        "href": "/tools/expectancy-calculator/"
+      },
+      {
+        "label": "Study R and expectancy",
+        "href": "/risk-management/risk-reward-ratio/"
+      }
+    ],
+    "assumptions": [
+      "Synthetic two-average outcome model with constant inputs; not a forecast.",
+      "The 1.5-pip cost is additional, charged on every trade and not already in the payoffs."
+    ]
+  },
+  {
+    "id": "E03",
+    "caseId": "usd-concentration",
+    "title": "Shared dollar exposure",
+    "objective": "Calculate signed currency legs and distinguish common currency exposure from planned stop-loss budgets.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. A USD account with 10,000 USD equity holds three long positions: 0.10 lots EUR/USD, 0.10 lots GBP/USD and 0.10 lots AUD/USD.",
+      "Each standard lot contains 100,000 base-currency units. At one illustrative instant, EUR/USD is 1.10 USD per EUR, GBP/USD is 1.25 USD per GBP and AUD/USD is 0.65 USD per AUD.",
+      "Represent each position as a positive base-currency leg and a negative USD quote-currency leg. These are exposure units, not literal account cash balances. Each position also has a separately stipulated 100 USD planned stop-loss budget, with zero additional costs.",
+      "Calculate the signed combined USD quote-currency exposure. Use a minus sign for a short USD leg. Keep this quantity separate from the stop-loss budgets."
+    ],
+    "decisionQuestion": "Does holding three different pair names remove common currency exposure? Explain what the currency legs reveal and what a stop-loss budget measures separately.",
+    "answer": {
+      "numeric": -30000,
+      "unit": "USD exposure",
+      "working": [
+        "Each base leg = 0.10 × 100,000 = 10,000 base units.",
+        "EUR/USD USD leg = −10,000 × 1.10 = −11,000 USD.",
+        "GBP/USD USD leg = −10,000 × 1.25 = −12,500 USD.",
+        "AUD/USD USD leg = −10,000 × 0.65 = −6,500 USD.",
+        "Net USD leg = −11,000 − 12,500 − 6,500 = −30,000 USD."
+      ]
+    },
+    "correctDecision": "All three long base/USD positions contain negative USD legs, so the portfolio shares one dollar direction. Currency exposure and the sum of planned stop-loss budgets are separate measures.",
+    "explanation": [
+      "Shared currency exposure can be calculated without estimating historical correlations. It does not imply that the three pairs will move identically.",
+      "A coherent shock scenario specifies each currency relative to the same account currency. Stop triggers, gaps and broker netting rules require separate treatment.",
+      "The portfolio has a −30,000 USD quote leg against its three positive foreign-currency legs. This is an exposure measure, not a 30,000 USD maximum loss.",
+      "The separate planned stop-loss budgets sum to 300 USD. They are a different measure and do not establish a worst-case portfolio loss or independent outcomes."
+    ],
+    "commonMistake": "Assuming different pair names imply independent outcomes, or treating the signed currency exposure as a maximum possible cash loss.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=usd-concentration",
+    "toolLinks": [
+      {
+        "label": "Inspect portfolio exposure",
+        "href": "/tools/portfolio-exposure/"
+      },
+      {
+        "label": "Study portfolio correlation and heat",
+        "href": "/risk-management/portfolio-correlation/"
+      }
+    ],
+    "assumptions": [
+      "Synthetic prices and positions; all conversion rates refer to one illustrative instant.",
+      "The three 100 USD stop budgets are stipulated separately. Currency exposure is not a cash balance or a loss bound."
+    ]
+  },
+  {
+    "id": "E04",
+    "caseId": "backtest-sequence",
+    "title": "Order of returns and maximum drawdown",
+    "objective": "Track current-equity compounding and measure drawdown against the running equity peak.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. Two accounts each start at 10,000 USD. Before every trade, the price-move risk is 10% of that account's current equity. This large fraction is chosen for visible arithmetic and is not a recommended or safe risk level.",
+      "Sequence A has net R outcomes +1, +1, +1, -1, -1. Sequence B has net R outcomes -1, +1, -1, +1, +1. Equity after each trade equals prior equity multiplied by (1 + 0.10 times that trade's R outcome).",
+      "All outcomes are already net, with no extra costs, deposits, withdrawals or execution variation. Include the initial equity when tracking the running peak.",
+      "Build the equity path and calculate the largest peak-to-subsequent-trough percentage drawdown for Sequence A. Express the result as a percent, not a decimal fraction."
+    ],
+    "decisionQuestion": "For these identical sets of multiplicative returns, which of ending equity and maximum drawdown can change when the trade order changes, and why?",
+    "answer": {
+      "numeric": 19,
+      "unit": "%",
+      "working": [
+        "Sequence A equity: 10,000 → 11,000 → 12,100 → 13,310 → 11,979 → 10,781.10 USD.",
+        "Peak = 13,310 USD; subsequent trough = 10,781.10 USD.",
+        "Maximum drawdown = (13,310 − 10,781.10) / 13,310 × 100 = 19%."
+      ]
+    },
+    "correctDecision": "The same multiplicative factors produce identical final equity in this model, while their order can change the running peak and maximum drawdown.",
+    "explanation": [
+      "Peak-to-trough maximum drawdown differs from loss measured only against starting capital. Include the initial account value when tracking the peak.",
+      "Resampling can investigate conditional sequence risk, but independent resampling can lose dependence. Moving blocks preserve some local ordering, not every feature of a changing market.",
+      "Both sequences finish at 10,781.10 USD, a 7.811% gain in this model. Sequence A reaches 19% maximum drawdown; Sequence B reaches 10.9%.",
+      "A path-dependent constraint can therefore distinguish two sequences with the same final balance. The five invented trades do not describe a real strategy distribution."
+    ],
+    "commonMistake": "Measuring every decline against the starting account instead of the running peak, or assuming equal win rates force identical drawdowns.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=backtest-sequence",
+    "toolLinks": [
+      {
+        "label": "Resample actual net R observations",
+        "href": "/tools/strategy-resilience/"
+      },
+      {
+        "label": "Explore the constant-parameter simulator",
+        "href": "/tools/monte-carlo-simulator/"
+      },
+      {
+        "label": "Study drawdown and kill switches",
+        "href": "/risk-management/drawdown-killswitch/"
+      }
+    ],
+    "assumptions": [
+      "All five observations are invented, net of any already-included costs; extra cost is zero.",
+      "The 10% risk fraction is an arithmetic illustration, not a recommended or safe threshold. No deposits, withdrawals or execution variation."
+    ]
+  },
+  {
+    "id": "E05",
+    "caseId": "journal-quality",
+    "title": "Cleaning a mixed journal export",
+    "objective": "Define a valid completed-trade sample before calculating mean realised net R.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. A journal export contains five rows, in this order: A-01, completed, realised net R +1; B-02, completed, realised net R -1; B-02, copied completed row, net R -1; C-03, planned, hypothetical target R +2; D-04, completed, realised net R +2.",
+      "You have confirmed that the second B-02 row is an accidental copy of the same trade, not a partial fill or another completed trade. Each other completed record represents one unique fully closed trade.",
+      "A planned target is not a realised outcome. Completed outcomes are already net, and there are no further cost adjustments.",
+      "Select the records that belong in a realised-performance sample and calculate mean net R per valid completed trade. Report the mean to three decimal places and state which rows you retained."
+    ],
+    "decisionQuestion": "Which rows should be retained or excluded, and what documented reason supports each exclusion?",
+    "answer": {
+      "numeric": 0.6666666666666666,
+      "unit": "R per trade",
+      "working": [
+        "Valid IDs: A-01, B-02 and D-04. Valid sample size = 3.",
+        "Total realised net R = 1 − 1 + 2 = 2R.",
+        "Mean net R = 2 / 3 = 0.666666…R, or 0.667R to three decimal places."
+      ]
+    },
+    "correctDecision": "Retain A-01, one B-02 and D-04. Exclude the confirmed accidental duplicate and the planned target; retain the legitimate losing trade.",
+    "explanation": [
+      "Exclusions need reasons and an audit trail. Do not remove legitimate losing trades simply because they make the mean smaller.",
+      "Real exports can contain partial fills and reused order IDs. Define the unit of analysis before deciding what counts as a duplicate.",
+      "The cleaned mean is 0.667R from three completed trades. Averaging all five rows would mix realised results with a plan and a duplicate.",
+      "Three invented trades are enough to demonstrate data cleaning, not to establish an edge or a reliable future win rate."
+    ],
+    "commonMistake": "Averaging every numeric R cell, double-weighting the copied loss, or removing a legitimate losing trade while cleaning the file.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=journal-quality",
+    "toolLinks": [
+      {
+        "label": "Check a journal CSV",
+        "href": "/tools/journal-analyzer/"
+      },
+      {
+        "label": "Keep plans separate from completed records",
+        "href": "/tools/pre-trade-ticket/"
+      },
+      {
+        "label": "Study journal metrics",
+        "href": "/traders-workshop/journal-metrics/"
+      }
+    ],
+    "assumptions": [
+      "The file is synthetic. The duplicate is explicitly known to be an accidental copy.",
+      "The completed R values are realised and already net. The planned +2R is a target, not an outcome."
+    ]
+  },
+  {
+    "id": "E06",
+    "caseId": "margin-risk",
+    "title": "Free margin and stop-loss risk",
+    "objective": "Convert a new position to account-currency notional, calculate its margin and include existing used margin.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. An account currently has 5,000 USD equity and 1,000 USD used margin for positions already open. It considers adding a 0.50-lot EUR/USD position.",
+      "Use 100,000 EUR per standard lot, a fixed example price of 1.10 USD per EUR and a simple 30:1 leverage model. Required margin for the new position equals its USD notional divided by 30.",
+      "The account's equity stays unchanged on entry. There are no spread costs, commission, margin tiers, hedging offsets or other adjustments. A separate planned stop is 20 pips from entry, with a pip value of 10 USD per pip per standard lot.",
+      "Calculate account free margin immediately after adding the new position. Round the final USD result to two decimal places."
+    ],
+    "decisionQuestion": "How do the new margin requirement and the planned stop-loss amount differ, and which margin amounts belong in the free-margin calculation?",
+    "answer": {
+      "numeric": 2166.666666666667,
+      "unit": "USD",
+      "working": [
+        "New notional = 0.50 × 100,000 × 1.10 = 55,000 USD.",
+        "New margin = 55,000 / 30 = 1,833.333… USD.",
+        "Post-position free margin = 5,000 − 1,000 − 1,833.333… = 2,166.666… USD, or 2,166.67 USD.",
+        "Separate planned price-move loss = 0.50 × 20 × 10 = 100 USD."
+      ]
+    },
+    "correctDecision": "Margin is collateral based on notional value and the supplied leverage model. Planned stop-loss risk is calculated separately from volume, stop distance and pip value. Free margin subtracts both existing and new margin from current equity.",
+    "explanation": [
+      "Use current equity rather than replacing it with an old account balance. Current used margin and new-position margin must refer to consistent account units.",
+      "Higher leverage changes collateral in this model at a fixed notional position; it does not change the cash value of a 20-pip move.",
+      "The simple model leaves 2,166.67 USD of free margin after the new position, assuming equity does not change on entry. The separately planned price-move loss is 100 USD.",
+      "Those values do not reproduce broker margin tiers, hedging offsets, spread on entry, equity changes or close-out rules."
+    ],
+    "commonMistake": "Treating required margin as the loss at the stop, or omitting existing used margin because it was committed before the new trade.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=margin-risk",
+    "toolLinks": [
+      {
+        "label": "Recalculate account and new-position margin",
+        "href": "/tools/margin-calculator/"
+      },
+      {
+        "label": "Study leverage and margin",
+        "href": "/forex-basics/forex-leverage-and-margin/"
+      }
+    ],
+    "assumptions": [
+      "Synthetic linear FX contract and a simple 30:1 leverage model; not a statement of rules applying to a particular account.",
+      "Equity is held constant at entry and additional costs, tiers and offsets are zero."
+    ]
+  },
+  {
+    "id": "E07",
+    "caseId": "gap-execution",
+    "title": "Realised loss after an adverse fill",
+    "objective": "Use a supplied actual fill distance and count the stated round-trip commission once.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. A 0.50-lot EUR/USD long has a planned stop 20 pips below entry. In the specified gap scenario, its actual closing price is 35 pips below entry.",
+      "The pip value is 10 USD per pip per standard lot. Round-trip commission is 7 USD per lot, charged once for the completed position.",
+      "The supplied entry-to-closing distance already uses the transaction prices in this scenario. No separate spread, additional slippage, financing or other cost is charged.",
+      "Calculate the total realised loss, including commission. Report a positive USD loss amount, rather than a signed P&L figure, and round to two decimal places."
+    ],
+    "decisionQuestion": "Which distance should determine realised price-move loss, and should the planned stop distance be added to it?",
+    "answer": {
+      "numeric": 178.5,
+      "unit": "USD loss",
+      "working": [
+        "Position pip value = 0.50 × 10 = 5 USD per pip.",
+        "Actual price-move loss = 35 × 5 = 175 USD.",
+        "Round-trip commission = 0.50 × 7 = 3.50 USD.",
+        "Total loss = 175 + 3.50 = 178.50 USD."
+      ]
+    },
+    "correctDecision": "Use the full 35-pip actual adverse move from entry to closing and add the round-trip commission once. The planned 20-pip distance is not an extra move to add.",
+    "explanation": [
+      "Separate the trigger level from the realised fill. Evaluate the actual contract and any explicit execution protection separately.",
+      "Spread and slippage should not be added again if their effect is already contained in the entry-to-exit price distance being used.",
+      "The planned 20-pip loss plus commission was 103.50 USD. The supplied 35-pip execution produces a total loss of 178.50 USD, which is 75 USD more.",
+      "The example demonstrates a specified adverse fill. It does not predict how far any future gap or execution can move."
+    ],
+    "commonMistake": "Using the planned stop as a guaranteed fill, adding the planned 20 pips to the full actual move, or charging price effects already included in the supplied execution distance again.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=gap-execution",
+    "toolLinks": [
+      {
+        "label": "Recalculate profit and loss",
+        "href": "/tools/profit-loss-calculator/"
+      },
+      {
+        "label": "Study execution quality",
+        "href": "/choosing-broker/execution-quality/"
+      },
+      {
+        "label": "Study weekend gaps",
+        "href": "/trading-hours/weekend-gaps/"
+      }
+    ],
+    "assumptions": [
+      "All prices and the adverse closing distance are invented and supplied as facts of this exercise.",
+      "One round-trip commission of 7 USD per lot; no separate additional spread, slippage or financing charge."
+    ]
+  },
+  {
+    "id": "E08",
+    "caseId": "drawdown-recovery",
+    "title": "Recovery from a drawdown",
+    "objective": "Calculate a recovery percentage using the capital remaining after a loss.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. An account starts with 10,000 USD and loses 25% of that starting amount. There are no deposits, withdrawals or other cash flows.",
+      "Find the percentage gain, measured from the capital remaining after that loss, which would arithmetically restore the original 10,000 USD.",
+      "Ignore subsequent costs, taxes and inflation for this identity. Calculate the required recovery return to two decimal places. This task makes no claim about whether or when that return can be achieved."
+    ],
+    "decisionQuestion": "Which amount belongs in the denominator when calculating the recovery return: starting capital or the capital remaining after the loss? Explain your choice.",
+    "answer": {
+      "numeric": 33.333333333333336,
+      "unit": "%",
+      "working": [
+        "Missing capital = 10,000 − 7,500 = 2,500 USD.",
+        "Required gain = 2,500 / 7,500 × 100 = 33.333333…%.",
+        "A gain of 25% from 7,500 would reach only 9,375 USD."
+      ]
+    },
+    "correctDecision": "Divide the missing capital by the remaining account capital, because the recovery gain is measured from the smaller post-loss base.",
+    "explanation": [
+      "Drawdown and recovery use different denominators. At a 50% loss, the same identity gives a 100% recovery requirement.",
+      "A deposit changes the capital available but is not a trading gain; keep cash flows separate in performance records.",
+      "The arithmetic recovery requirement is 33.33%, with no allowance here for subsequent costs, taxes or cash flows.",
+      "This is a percentage identity, not a forecast, a deadline or a reason to increase position risk."
+    ],
+    "commonMistake": "Repeating the original loss percentage as the required recovery gain, or applying a universal rule that simply doubles every drawdown percentage.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=drawdown-recovery",
+    "toolLinks": [
+      {
+        "label": "Recalculate drawdown recovery",
+        "href": "/tools/drawdown-calculator/"
+      },
+      {
+        "label": "Study drawdown and kill switches",
+        "href": "/risk-management/drawdown-killswitch/"
+      }
+    ],
+    "assumptions": [
+      "Synthetic account values with no deposits, withdrawals or other cash flows.",
+      "The calculation restores the starting nominal amount; it does not forecast the return attainable."
+    ]
+  },
+  {
+    "id": "E09",
+    "caseId": "partial-exit",
+    "title": "Net R across two partial exits",
+    "objective": "Weight partial-exit cash outcomes by volume and preserve the initial definition of one R.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. A EUR/USD long starts with 1.00 lot at 1.1000 and an initial stop at 1.0980, a distance of 20 pips. Pip value is 10 USD per pip per standard lot.",
+      "Define 1R as the original full-position price-move risk at that initial stop, before commission. Close 0.50 lot at 1.1020, a gain of 20 pips, and the other 0.50 lot at 1.1040, a gain of 40 pips.",
+      "The round-trip commission for the entire original 1.00 lot is 7 USD in total. The supplied transaction prices already define the price distances. There are no additional price costs, financing or minimum-ticket fees.",
+      "Calculate the completed trade's net cash result and divide it by the original definition of 1R. Report net R to three decimal places."
+    ],
+    "decisionQuestion": "How should the two partial outcomes and the total commission be combined without treating each half as a full-position trade?",
+    "answer": {
+      "numeric": 1.465,
+      "unit": "R",
+      "working": [
+        "First partial gross P&L = 0.50 × 20 × 10 = 100 USD.",
+        "Second partial gross P&L = 0.50 × 40 × 10 = 200 USD.",
+        "Total net P&L = 100 + 200 − 7 = 293 USD.",
+        "Net R = 293 / 200 = 1.465R."
+      ]
+    },
+    "correctDecision": "Weight each exit by the volume actually closed, add the two cash results, deduct the single total commission and divide by the unchanged original price-risk amount.",
+    "explanation": [
+      "Keep the initial risk definition fixed for a completed-trade R metric, even when volume changes later.",
+      "A broker may have minimum-ticket fees or a different charge convention. Those are deliberately excluded from this linear commission example.",
+      "The weighted gross result is 300 USD, or 1.5R. The stated commission reduces it to 293 USD, or 1.465R.",
+      "This comparison does not establish that partial exits outperform another management rule; a strategy comparison needs its own consistent sample."
+    ],
+    "commonMistake": "Adding the full-position +1R and +2R outcomes without half-volume weights, changing the R denominator after an exit, or charging the full 7 USD commission to each half.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=partial-exit",
+    "toolLinks": [
+      {
+        "label": "Check each partial cash result",
+        "href": "/tools/profit-loss-calculator/"
+      },
+      {
+        "label": "Review closed-trade metrics",
+        "href": "/tools/journal-analyzer/"
+      },
+      {
+        "label": "Study journal metrics",
+        "href": "/traders-workshop/journal-metrics/"
+      }
+    ],
+    "assumptions": [
+      "Synthetic linear contract, initial risk defined before costs, with no financing or additional price cost.",
+      "The 7 USD figure is the total round-trip charge for the full original volume, not a separate fee for each exit."
+    ]
+  },
+  {
+    "id": "E10",
+    "caseId": "out-of-sample",
+    "title": "Evaluating a frozen strategy on held-out trades",
+    "objective": "Calculate a descriptive holdout mean while keeping training selection separate from untouched evaluation.",
+    "prompt": [
+      "This is a wholly hypothetical teaching exercise. Researchers try 100 strategy variations on one training set and select the variation with a training mean of +0.40R per trade.",
+      "They freeze that version's rules before observing five held-out trade outcomes: +1R, -1R, -1R, +0.5R, -1R. All five outcomes are already net, and all must be retained.",
+      "There are no additional cost deductions.",
+      "Calculate the observed mean net R per held-out trade, including its sign. Separately explain what a five-trade evaluation can and cannot establish, and what happens to its holdout status if the rules are tuned using these outcomes."
+    ],
+    "decisionQuestion": "How should this selected training result and the five fresh outcomes be reported, and can these same five trades remain an untouched test after retuning on them?",
+    "answer": {
+      "numeric": -0.3,
+      "unit": "R per trade",
+      "working": [
+        "Holdout total = 1 − 1 − 1 + 0.5 − 1 = −1.5R.",
+        "Observed holdout mean = −1.5 / 5 = −0.30R per trade.",
+        "The selected +0.40R training mean is a separate statistic from a different dataset."
+      ]
+    },
+    "correctDecision": "Report the held-out observations separately for the version frozen beforehand, with the small sample and training selection process visible. Once these outcomes guide retuning, they are no longer untouched evaluation data for the changed version.",
+    "explanation": [
+      "Record every variation tried, the data split and the rules frozen before evaluation. This makes selection and later changes inspectable.",
+      "Bootstrap scenarios condition on the supplied sample. They do not repair selection bias, omitted costs or a nonrepresentative test period.",
+      "The illustrative holdout reports −0.30R per trade across five observations. That is the observed result of this sample, not a known population expectancy.",
+      "Five trades do not prove that the strategy has no edge or a stable negative edge. A changed rule set needs a new version and a genuinely fresh evaluation plan."
+    ],
+    "commonMistake": "Treating the selected training mean as proven future expectancy, mixing it into the holdout average, or retuning on the holdout while continuing to call it untouched.",
+    "suggestedMinutes": 5,
+    "caseUrl": "/tools/decision-lab/#case=out-of-sample",
+    "toolLinks": [
+      {
+        "label": "Write a strategy testing protocol",
+        "href": "/toolkit/strategy-testing-protocol/"
+      },
+      {
+        "label": "Inspect conditional sample resilience",
+        "href": "/tools/strategy-resilience/"
+      },
+      {
+        "label": "Study backtesting and forward testing",
+        "href": "/traders-workshop/backtesting-forward-testing/"
+      }
+    ],
+    "assumptions": [
+      "All training and holdout numbers are invented; no real strategy track record is claimed.",
+      "The five holdout outcomes are already net and all are retained. Their mean is descriptive, not a forecast or proof of an edge."
+    ]
+  }
+]

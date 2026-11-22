@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Anatomy of one pip</title>
+<desc id="desc">EUR/USD moves from 1.0842 to 1.0843, a change of 0.0001 USD per EUR, equal to one pip. A 100,000 EUR lot changes by 10 USD. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D01"><dc:title>Anatomy of one pip</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D01"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D01 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Anatomy of one pip</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">EUR/USD example · one pip is the fourth decimal place.</text>
+<text x="170" y="300" font-size="76" fill="#12304a" font-weight="700" text-anchor="start">1.0842</text>
+<text x="736" y="300" font-size="76" fill="#087c83" font-weight="700" text-anchor="start">1.0843</text>
+<line x1="500" y1="275" x2="683" y2="275" stroke="#4d6272" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="593" y="245" font-size="26" fill="#087c83" font-weight="700" text-anchor="middle">+1 pip</text>
+<text x="170" y="345" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">starting quote</text>
+<text x="736" y="345" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">ending quote</text>
+<line x1="150" y1="442" x2="1050" y2="442" stroke="#12304a" stroke-width="3"/>
+<line x1="150" y1="432" x2="150" y2="452" stroke="#12304a" stroke-width="2"/>
+<text x="150" y="485" font-size="22" fill="#193547" font-weight="400" text-anchor="middle">1.0840</text>
+<line x1="375" y1="432" x2="375" y2="452" stroke="#12304a" stroke-width="2"/>
+<text x="375" y="485" font-size="22" fill="#193547" font-weight="400" text-anchor="middle">1.0841</text>
+<line x1="600" y1="432" x2="600" y2="452" stroke="#12304a" stroke-width="2"/>
+<text x="600" y="485" font-size="22" fill="#193547" font-weight="400" text-anchor="middle">1.0842</text>
+<line x1="825" y1="432" x2="825" y2="452" stroke="#12304a" stroke-width="2"/>
+<text x="825" y="485" font-size="22" fill="#193547" font-weight="400" text-anchor="middle">1.0843</text>
+<line x1="1050" y1="432" x2="1050" y2="452" stroke="#12304a" stroke-width="2"/>
+<text x="1050" y="485" font-size="22" fill="#193547" font-weight="400" text-anchor="middle">1.0844</text>
+<line x1="600" y1="400" x2="825" y2="400" stroke="#087c83" stroke-width="3"/>
+<line x1="600" y1="390" x2="600" y2="410" stroke="#087c83" stroke-width="2"/>
+<line x1="825" y1="390" x2="825" y2="410" stroke="#087c83" stroke-width="2"/>
+<text x="712" y="382" font-size="24" fill="#087c83" font-weight="700" text-anchor="middle">0.0001</text>
+<text x="56" y="551" font-size="28" fill="#12304a" font-weight="700" text-anchor="start">0.0001 USD/EUR × 100,000 EUR = 10 USD per pip per lot</text>
+<text x="56" y="590" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">A fifth decimal, when quoted, is one tenth of this pip.</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D01 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D01</text></g>
+</svg>

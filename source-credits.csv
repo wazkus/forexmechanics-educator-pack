@@ -1,0 +1,36 @@
+resource_id,title,version,source_url,license_url,creator,changes,notice
+D01,Anatomy of one pip,1.0.0,https://forexmechanics.com/educators/#D01,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D02,Convert a JPY pip into EUR,1.0.0,https://forexmechanics.com/educators/#D02,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D03,From risk budget to position size,1.0.0,https://forexmechanics.com/educators/#D03,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D04,The lot step can cross a cash budget,1.0.0,https://forexmechanics.com/educators/#D04,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D05,A gross edge can disappear after costs,1.0.0,https://forexmechanics.com/educators/#D05,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D06,Break-even win rate includes costs,1.0.0,https://forexmechanics.com/educators/#D06,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D07,"Three pair names, one shared USD leg",1.0.0,https://forexmechanics.com/educators/#D07,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D08,Exposure and stop budgets measure different things,1.0.0,https://forexmechanics.com/educators/#D08,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D09,"Same outcomes, different equity paths",1.0.0,https://forexmechanics.com/educators/#D09,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D10,Drawdown is measured from the previous peak,1.0.0,https://forexmechanics.com/educators/#D10,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D11,Five records are not five completed trades,1.0.0,https://forexmechanics.com/educators/#D11,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D12,A target and a realised outcome are different fields,1.0.0,https://forexmechanics.com/educators/#D12,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D13,Account margin arithmetic,1.0.0,https://forexmechanics.com/educators/#D13,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D14,"Margin is collateral, not a loss budget",1.0.0,https://forexmechanics.com/educators/#D14,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D15,A stop trigger is not a guaranteed fill,1.0.0,https://forexmechanics.com/educators/#D15,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D16,A 25% loss needs a 33.33% recovery,1.0.0,https://forexmechanics.com/educators/#D16,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D17,Weight every partial exit by its volume,1.0.0,https://forexmechanics.com/educators/#D17,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D18,Keep the initial definition of R fixed,1.0.0,https://forexmechanics.com/educators/#D18,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D19,Selected training is not untouched evaluation,1.0.0,https://forexmechanics.com/educators/#D19,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+D20,Decision → calculation → consequence → explanation,1.0.0,https://forexmechanics.com/educators/#D20,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E01,Sizing a yen pair for a euro account,1.0.0,https://forexmechanics.com/educators/#E01,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E02,Execution costs and net expectancy,1.0.0,https://forexmechanics.com/educators/#E02,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E03,Shared dollar exposure,1.0.0,https://forexmechanics.com/educators/#E03,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E04,Order of returns and maximum drawdown,1.0.0,https://forexmechanics.com/educators/#E04,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E05,Cleaning a mixed journal export,1.0.0,https://forexmechanics.com/educators/#E05,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E06,Free margin and stop-loss risk,1.0.0,https://forexmechanics.com/educators/#E06,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E07,Realised loss after an adverse fill,1.0.0,https://forexmechanics.com/educators/#E07,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E08,Recovery from a drawdown,1.0.0,https://forexmechanics.com/educators/#E08,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E09,Net R across two partial exits,1.0.0,https://forexmechanics.com/educators/#E09,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+E10,Evaluating a frozen strategy on held-out trades,1.0.0,https://forexmechanics.com/educators/#E10,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+L01,From a risk budget to an account check,1.0.0,https://forexmechanics.com/educators/#L01,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+L02,Execution costs and the price of a fill,1.0.0,https://forexmechanics.com/educators/#L02,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+L03,Read the whole position: exposure and partial exits,1.0.0,https://forexmechanics.com/educators/#L03,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+L04,Drawdown: the path and the recovery denominator,1.0.0,https://forexmechanics.com/educators/#L04,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is
+L05,Evidence before conclusions: journals and holdout tests,1.0.0,https://forexmechanics.com/educators/#L05,https://creativecommons.org/licenses/by/4.0/,ForexMechanics,Describe changes or state unchanged,Provided as-is

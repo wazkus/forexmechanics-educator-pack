@@ -1,0 +1,456 @@
+[
+  {
+    "id": "L01",
+    "title": "From a risk budget to an account check",
+    "minutes": 40,
+    "objectives": [
+      "Convert pip value into the account currency before calculating position size.",
+      "Round volume down to the supplied lot step and verify the planned loss.",
+      "Keep position margin, free margin and planned stop-loss risk as separate quantities."
+    ],
+    "exerciseIds": [
+      "E01",
+      "E06"
+    ],
+    "diagramIds": [
+      "D02",
+      "D03",
+      "D04",
+      "D13",
+      "D14"
+    ],
+    "materials": [
+      "Exercise E01 and E06 sheets with separate worked solutions.",
+      "Diagrams D02-D04 and D13-D14; paper or a blank calculation sheet.",
+      "Decision Lab and the pip, position-size and margin calculators; printed worked examples provide an alternative.",
+      "Use the exercises' fixed conversion rates and contract assumptions for marking. Calculator defaults or current rates may differ."
+    ],
+    "steps": [
+      {
+        "minutes": 4,
+        "label": "Name the quantities",
+        "instruction": "Ask learners to label a risk budget, pip value, lot size, margin and free margin with their units. Collect a first answer before discussing it."
+      },
+      {
+        "minutes": 5,
+        "label": "Trace the currency conversion",
+        "instruction": "Use D02-D04 to trace contract units to quote-currency pip value and then account-currency pip value. Ask where the familiar 10-per-pip shortcut would fail in E01."
+      },
+      {
+        "minutes": 10,
+        "label": "Exercise E01: size the yen position",
+        "instruction": "Learners calculate independently, show the units and round down to the stated lot step. They then check the jpy-position case in Decision Lab and explain any correction. Enter the exercise assumptions explicitly when using a calculator."
+      },
+      {
+        "minutes": 5,
+        "label": "Separate collateral from a loss budget",
+        "instruction": "Use D13-D14 to distinguish existing used margin, the new margin requirement, remaining free margin and the separate stop-loss budget. Available margin is not a recommendation to open a position."
+      },
+      {
+        "minutes": 10,
+        "label": "Exercise E06: check the account",
+        "instruction": "Learners calculate the new notional, margin requirement and post-position free margin before checking the margin-risk case. Compare these with the separately calculated planned price-move loss."
+      },
+      {
+        "minutes": 6,
+        "label": "Explain and check",
+        "instruction": "Pairs identify one unit error and one margin-versus-risk error the examples prevent. Finish with the individual check questions; record the explanation as well as the number."
+      }
+    ],
+    "checks": [
+      {
+        "question": "In E01, what lot size respects the 100 EUR budget, and why is 0.67 lots too large?",
+        "expected": "0.66 lots. Pip value is 6 EUR per pip per lot; 0.66 x 25 x 6 = 99 EUR of planned price-move risk. At 0.67 lots the model gives 100.50 EUR, above the budget."
+      },
+      {
+        "question": "In E06, what is free margin after the new position, and is it the planned loss at the stop?",
+        "expected": "Free margin is approximately 2,166.67 USD: 5,000 minus 1,000 minus 55,000/30. The separate planned price-move loss is 100 USD. They measure different things."
+      }
+    ],
+    "limitation": "Inputs are synthetic and fixed. E01 excludes execution costs; E06 uses a simple leverage model without tiers or offsets. Planned stop-loss loss and free margin do not bound an actual trade's loss. Neither calculation establishes a safe risk percentage or broker-specific account rules.",
+    "links": [
+      {
+        "label": "Decision Lab: a yen pip on a euro account",
+        "href": "/tools/decision-lab/#case=jpy-position"
+      },
+      {
+        "label": "Decision Lab: margin is collateral",
+        "href": "/tools/decision-lab/#case=margin-risk"
+      },
+      {
+        "label": "Pip value calculator",
+        "href": "/tools/pip-calculator/"
+      },
+      {
+        "label": "Position size calculator",
+        "href": "/tools/position-size-calculator/"
+      },
+      {
+        "label": "Margin calculator",
+        "href": "/tools/margin-calculator/"
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "title": "Execution costs and the price of a fill",
+    "minutes": 40,
+    "objectives": [
+      "Label results as gross or net and deduct an additional cost exactly once.",
+      "Express the supplied pip cost in units of the stated initial risk, R.",
+      "Calculate a realised loss from a supplied fill distance instead of assuming execution at the planned stop."
+    ],
+    "exerciseIds": [
+      "E02",
+      "E07"
+    ],
+    "diagramIds": [
+      "D05",
+      "D06",
+      "D15"
+    ],
+    "materials": [
+      "Exercise E02 and E07 sheets with gross/net labels and separate worked solutions.",
+      "Diagrams D05-D06 and D15; paper for a cost reconciliation.",
+      "Decision Lab, trading-cost analyzer, expectancy calculator and profit/loss calculator, or printed calculations.",
+      "Use only the supplied additional costs. E07's closing distance already represents the supplied adverse fill."
+    ],
+    "steps": [
+      {
+        "minutes": 4,
+        "label": "Read the labels first",
+        "instruction": "Present E02's gross results and ask whether a cost has already been included. Each learner states what 1R means before calculating."
+      },
+      {
+        "minutes": 6,
+        "label": "Build one gross-to-net bridge",
+        "instruction": "Use D05-D06 to separate gross expectancy, additional cost in R and net expectancy. Mark where a second deduction would count the same cost twice."
+      },
+      {
+        "minutes": 10,
+        "label": "Exercise E02: does the stated edge survive?",
+        "instruction": "Learners calculate gross expectancy, convert the 1.5-pip additional cost into R and derive net expectancy. Check the execution-costs case, then compare with the expectancy calculator using the same assumptions."
+      },
+      {
+        "minutes": 5,
+        "label": "Compare a stop instruction with a fill",
+        "instruction": "Use D15 to distinguish E07's planned 20-pip stop from its supplied 35-pip adverse closing distance. Ask what evidence would be needed to analyse a real execution rather than this supplied example."
+      },
+      {
+        "minutes": 9,
+        "label": "Exercise E07: reconcile the loss",
+        "instruction": "Learners calculate price-move loss and round-trip commission separately, then add them once. Check the gap-execution case and reproduce it in the profit/loss calculator where the supplied assumptions can be entered."
+      },
+      {
+        "minutes": 6,
+        "label": "Exit check",
+        "instruction": "Learners explain one omission and one double-counting error. Use the check questions independently; require a gross/net label or cost label on each answer."
+      }
+    ],
+    "checks": [
+      {
+        "question": "In E02, what are gross expectancy, additional cost in R and net expectancy?",
+        "expected": "Gross expectancy is 0.45 x 1.8 minus 0.55 x 1 = +0.26R. Additional cost is 1.5/5 = 0.30R per trade. Net expectancy is -0.04R per trade under the stated assumptions."
+      },
+      {
+        "question": "What loss does E07 produce, and why is another 15-pip slippage charge inappropriate?",
+        "expected": "35 x 0.50 x 10 = 175 USD price-move loss, plus 0.50 x 7 = 3.50 USD commission: 178.50 USD total. The 35-pip closing distance already includes the supplied adverse fill; charging the extra distance again counts it twice."
+      }
+    ],
+    "limitation": "These are synthetic examples, not measured execution quality or a future cost distribution. The gross-to-net example holds win rate and payoffs fixed. Changing a stop can change a strategy's outcomes; the cost ratio alone cannot select a better stop. Actual order handling depends on product, order terms and broker.",
+    "links": [
+      {
+        "label": "Decision Lab: execution consumes the edge",
+        "href": "/tools/decision-lab/#case=execution-costs"
+      },
+      {
+        "label": "Decision Lab: stop price and fill price",
+        "href": "/tools/decision-lab/#case=gap-execution"
+      },
+      {
+        "label": "Trading-cost analyzer",
+        "href": "/tools/trading-costs/"
+      },
+      {
+        "label": "Expectancy calculator",
+        "href": "/tools/expectancy-calculator/"
+      },
+      {
+        "label": "Profit/loss calculator",
+        "href": "/tools/profit-loss-calculator/"
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "title": "Read the whole position: exposure and partial exits",
+    "minutes": 40,
+    "objectives": [
+      "Represent a supplied FX position with signed base- and quote-currency legs.",
+      "Distinguish shared currency exposure from summed planned stop-loss budgets.",
+      "Weight partial exits by volume and reconcile one full-trade net result in the original R units."
+    ],
+    "exerciseIds": [
+      "E03",
+      "E09"
+    ],
+    "diagramIds": [
+      "D07",
+      "D08",
+      "D17",
+      "D18"
+    ],
+    "materials": [
+      "Exercise E03 and E09 sheets with separate worked solutions.",
+      "Diagrams D07-D08 and D17-D18; a blank table for currency legs or partial exits.",
+      "Decision Lab, portfolio-exposure tool and profit/loss calculator, or printed calculations.",
+      "Keep the original full-trade risk definition visible throughout E09 and allocate its total commission only once."
+    ],
+    "steps": [
+      {
+        "minutes": 4,
+        "label": "State the unit and scope",
+        "instruction": "Ask what a pair name hides about its two currency legs and what a partial exit hides about the remaining position. Learners label exposure, cash P&L and R as different measures."
+      },
+      {
+        "minutes": 6,
+        "label": "Build a currency-leg table",
+        "instruction": "Use D07-D08 to represent the three supplied long base/USD positions. Keep exposure units separate from the stated 100 USD stop-loss budget for each position."
+      },
+      {
+        "minutes": 10,
+        "label": "Exercise E03: find the common leg",
+        "instruction": "Learners calculate and sum the negative USD legs, then separately sum planned stop-loss budgets. Check the usd-concentration case and inspect the same synthetic positions with the portfolio-exposure tool."
+      },
+      {
+        "minutes": 5,
+        "label": "Keep one full-trade denominator",
+        "instruction": "Use D17-D18 to draw the two exit volumes against the original 1.00-lot position. Keep the initial price-move risk of 200 USD as the stated denominator of R."
+      },
+      {
+        "minutes": 9,
+        "label": "Exercise E09: combine the partial exits",
+        "instruction": "Learners calculate each partial's gross cash result, add them, deduct the single full-trade commission and convert the total to R. Check the partial-exit case. If calculating each leg separately, reconcile costs across the whole trade rather than charging the full commission to each exit."
+      },
+      {
+        "minutes": 6,
+        "label": "Reconcile and explain",
+        "instruction": "Pairs review units, signs, volume weights and cost allocation. Finish with individual answers to the check questions."
+      }
+    ],
+    "checks": [
+      {
+        "question": "In E03, what are the net USD leg and summed planned stop-loss budgets? Does either describe a guaranteed maximum loss?",
+        "expected": "The net USD quote leg is -30,000 USD; the separate planned stop-loss budgets sum to 300 USD. Exposure differs from planned loss. Neither establishes a guaranteed maximum loss or independent outcomes."
+      },
+      {
+        "question": "In E09, what is the combined net outcome in cash and R?",
+        "expected": "The partial gross results are 100 USD and 200 USD. Deduct the total 7 USD round-trip commission once: net P&L is 293 USD. Against the stated initial risk of 200 USD, the result is 1.465R."
+      }
+    ],
+    "limitation": "Prices, volumes and outcomes are synthetic. A shared currency leg does not establish a correlation estimate or identical price behaviour. The exposure representation does not imply literal currency borrowing. The partial-exit calculation evaluates the supplied exits; it does not show that partial exits improve a strategy.",
+    "links": [
+      {
+        "label": "Decision Lab: one common dollar leg",
+        "href": "/tools/decision-lab/#case=usd-concentration"
+      },
+      {
+        "label": "Decision Lab: weighted partial exits",
+        "href": "/tools/decision-lab/#case=partial-exit"
+      },
+      {
+        "label": "Portfolio exposure",
+        "href": "/tools/portfolio-exposure/"
+      },
+      {
+        "label": "Profit/loss calculator",
+        "href": "/tools/profit-loss-calculator/"
+      },
+      {
+        "label": "Portfolio correlation and heat",
+        "href": "/risk-management/portfolio-correlation/"
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "title": "Drawdown: the path and the recovery denominator",
+    "minutes": 40,
+    "objectives": [
+      "Track a running equity peak and calculate subsequent percentage drawdown from that peak.",
+      "Explain why the same supplied outcomes can have the same final equity and different drawdown paths.",
+      "Calculate the gain needed to restore a starting amount after a loss, using remaining capital as the denominator."
+    ],
+    "exerciseIds": [
+      "E04",
+      "E08"
+    ],
+    "diagramIds": [
+      "D09",
+      "D10",
+      "D16"
+    ],
+    "materials": [
+      "Exercise E04 and E08 sheets with separate worked solutions.",
+      "Diagrams D09-D10 and D16; a blank table with trade, equity, running peak and drawdown columns.",
+      "Decision Lab, drawdown calculator and an educator-led strategy-resilience demonstration, or printed paths.",
+      "Make the exercise's synthetic 10% risk fraction visible as an arithmetic assumption, never as a suggested risk level."
+    ],
+    "steps": [
+      {
+        "minutes": 4,
+        "label": "Predict before calculating",
+        "instruction": "Show E04's two sequences. Learners predict whether final equity and maximum drawdown must be identical, recording the predictions separately."
+      },
+      {
+        "minutes": 6,
+        "label": "Introduce the running peak",
+        "instruction": "Use D09-D10 to demonstrate one row of the equity table and identify the drawdown denominator. Explain that profit relative to initial capital can coexist with a drawdown from a later peak."
+      },
+      {
+        "minutes": 10,
+        "label": "Exercise E04: calculate the path",
+        "instruction": "Learners complete sequence A's table and find maximum drawdown. Compare its path with sequence B before checking the backtest-sequence case. Discuss what conditional resampling can illustrate and what fresh evidence it cannot create."
+      },
+      {
+        "minutes": 5,
+        "label": "Change the recovery denominator",
+        "instruction": "Use D16 to distinguish a loss measured against starting capital from a gain measured against remaining capital. Learners identify the two denominators before applying a formula."
+      },
+      {
+        "minutes": 9,
+        "label": "Exercise E08: restore the starting amount",
+        "instruction": "Learners calculate the gain required after the supplied 25% loss, then verify it in the drawdown-recovery case and drawdown calculator. Explain why the arithmetic says nothing about how quickly that gain could be earned."
+      },
+      {
+        "minutes": 6,
+        "label": "Individual exit check",
+        "instruction": "Use the check questions. Each learner gives one reason a reassuring final return is an incomplete description of the path. Do not turn the example into a recommended position-risk setting."
+      }
+    ],
+    "checks": [
+      {
+        "question": "In E04 sequence A, which peak and later trough determine maximum drawdown, and what is the result?",
+        "expected": "The running peak is 13,310 USD and the subsequent trough is 10,781.10 USD. Maximum drawdown is (13,310 - 10,781.10)/13,310 = 19%. Measuring only from the starting 10,000 USD misses this drawdown."
+      },
+      {
+        "question": "What gain restores the starting amount after E08's 25% loss, with no cash flows?",
+        "expected": "The account retains 75% of the starting amount. Recovery requires 25/75 = 33.333...% of remaining capital, approximately 33.33%, rather than 25%. This is required-return arithmetic, not a forecast."
+      }
+    ],
+    "limitation": "Paths and recovery inputs are synthetic, with no cash flows or execution variation. The 10% risk fraction makes the arithmetic visible; it is not a safe or recommended threshold. Resampling is conditional on its observations and model. It does not establish future drawdown, ruin probability or the attainability of a recovery return.",
+    "links": [
+      {
+        "label": "Decision Lab: same trades, different drawdown",
+        "href": "/tools/decision-lab/#case=backtest-sequence"
+      },
+      {
+        "label": "Decision Lab: recovery after a loss",
+        "href": "/tools/decision-lab/#case=drawdown-recovery"
+      },
+      {
+        "label": "Drawdown recovery calculator",
+        "href": "/tools/drawdown-calculator/"
+      },
+      {
+        "label": "Strategy resilience lab",
+        "href": "/tools/strategy-resilience/"
+      },
+      {
+        "label": "Drawdown and kill switches",
+        "href": "/risk-management/drawdown-killswitch/"
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "title": "Evidence before conclusions: journals and holdout tests",
+    "minutes": 40,
+    "objectives": [
+      "Select unique completed trades with valid realised net outcomes before calculating a journal statistic.",
+      "Keep planned targets separate from realised results and document an explicitly known duplicate.",
+      "Distinguish a selected training result from a frozen-rule holdout result and state the limits of a five-trade sample."
+    ],
+    "exerciseIds": [
+      "E05",
+      "E10"
+    ],
+    "diagramIds": [
+      "D11",
+      "D12",
+      "D19",
+      "D20"
+    ],
+    "materials": [
+      "Exercise E05 and E10 sheets with separate worked solutions.",
+      "Diagrams D11-D12, D19 and D20; a table for include/exclude decisions and reasons.",
+      "Decision Lab, journal analyzer and strategy testing protocol, or printed records and protocol questions.",
+      "If demonstrating an import, use an educator-prepared synthetic file in the tool's supported format. No learner account history is required."
+    ],
+    "steps": [
+      {
+        "minutes": 4,
+        "label": "Define the sample",
+        "instruction": "Ask whether five rows necessarily mean five completed trades. Learners write an inclusion rule before inspecting the E05 records."
+      },
+      {
+        "minutes": 6,
+        "label": "Audit the records",
+        "instruction": "Use D11-D12 to separate plans, completed outcomes and the explicitly known accidental duplicate. Require a reason for each inclusion or exclusion; do not remove an inconvenient losing trade."
+      },
+      {
+        "minutes": 9,
+        "label": "Exercise E05: compute a defensible mean",
+        "instruction": "Learners select unique completed trades, report sample size and calculate mean realised net R. Check the journal-quality case. If demonstrating the journal analyzer, first reconcile the file with the worksheet and stated inclusion rule."
+      },
+      {
+        "minutes": 6,
+        "label": "Separate selection from evaluation",
+        "instruction": "Use D19 to distinguish searching 100 training variations from evaluating one version frozen before the holdout observations. Ask what happens to the test's role if rules change after its results are seen."
+      },
+      {
+        "minutes": 9,
+        "label": "Exercise E10: report the unseen result",
+        "instruction": "Learners calculate the holdout mean without adding the training result or deducting already-included costs. Check the out-of-sample case. With D20 and the strategy testing protocol, draft a record of the frozen version, sample boundary and next evaluation step."
+      },
+      {
+        "minutes": 6,
+        "label": "Write a limited conclusion",
+        "instruction": "Use the check questions. Each learner writes one sentence reporting the result and sample size, followed by one sentence describing what those observations cannot establish."
+      }
+    ],
+    "checks": [
+      {
+        "question": "In E05, which records enter the mean, and what are the sample size and mean realised net R?",
+        "expected": "Include A-01, B-02 once, and D-04. Exclude the explicitly known accidental duplicate and planned target C-03. There are three unique completed trades; total is +2R and mean is 2/3R, approximately +0.667R per trade."
+      },
+      {
+        "question": "What does E10's five-trade holdout report, and what can it establish about the selected +0.40R training mean?",
+        "expected": "The holdout total is -1.5R and observed mean is -0.30R per trade. The +0.40R training mean is a separate selected statistic. Five observations do not validate a stable edge, prove permanent failure or forecast future performance. Retuning after seeing them requires a new evaluation boundary."
+      }
+    ],
+    "limitation": "Records and strategy results are invented teaching data. The duplicate is known to be accidental; real records need an audit trail rather than deletion based only on a repeated-looking row. Three or five observations are descriptive examples, not evidence of stable performance. This lesson assesses record handling and reasoning, not profitability or readiness to risk money.",
+    "links": [
+      {
+        "label": "Decision Lab: five rows are not five closed trades",
+        "href": "/tools/decision-lab/#case=journal-quality"
+      },
+      {
+        "label": "Decision Lab: the selected backtest meets unseen trades",
+        "href": "/tools/decision-lab/#case=out-of-sample"
+      },
+      {
+        "label": "Journal analyzer",
+        "href": "/tools/journal-analyzer/"
+      },
+      {
+        "label": "Strategy testing protocol",
+        "href": "/toolkit/strategy-testing-protocol/"
+      },
+      {
+        "label": "Pre-trade ticket and trade log",
+        "href": "/tools/pre-trade-ticket/"
+      }
+    ]
+  }
+]

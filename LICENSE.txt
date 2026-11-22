@@ -1,0 +1,25 @@
+ForexMechanics Educator Pack, version 1.0.0 - 27 October 2026
+Creator and attribution party: ForexMechanics
+Source: https://forexmechanics.com/educators/
+
+Licensed materials: the original diagrams, exercise text, worked answers,
+lesson plans, editable handouts and their formatting in this versioned pack.
+These materials are offered under Creative Commons Attribution 4.0
+International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Full license: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You may share and adapt the licensed materials, including commercially,
+subject to the license. Retain the supplied attribution, license and disclaimer
+notices, link to the source and license, and indicate changes. Do not imply
+endorsement. Do not add legal or technical restrictions that conflict with
+the license. The license terms govern; this notice is a short summary.
+CC BY 4.0 permissions already granted remain effective while its terms are met.
+Materials are provided as-is, without warranties.
+
+Excluded: the rest of the ForexMechanics website, application and calculator
+source code, third-party materials and trademark rights. Widget snippets
+permit embedding the hosted calculators; they do not license their engines.
+Using a site name for attribution does not imply endorsement.
+
+All numerical examples are hypothetical. These materials do not establish
+trading readiness, verify a strategy or promise a financial outcome.

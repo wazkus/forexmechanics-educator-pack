@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">The lot step can cross a cash budget</title>
+<desc id="desc">The 0.01-lot steps from 0.64 to 0.68 create risks of 96, 97.50, 99, 100.50 and 102 EUR. The 100 EUR budget lies between 0.66 and 0.67 lots; 0.66 lots risks 99 EUR. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D04"><dc:title>The lot step can cross a cash budget</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D04"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D04 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">The lot step can cross a cash budget</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Detail view · planned price-move risk · vertical axis starts at 90 EUR.</text>
+<line x1="152" y1="500" x2="1115" y2="500" stroke="#d4dee5" stroke-width="1"/>
+<text x="127" y="508" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">90</text>
+<line x1="152" y1="420" x2="1115" y2="420" stroke="#d4dee5" stroke-width="1"/>
+<text x="127" y="428" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">95</text>
+<line x1="152" y1="340" x2="1115" y2="340" stroke="#d4dee5" stroke-width="1"/>
+<text x="127" y="348" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">100</text>
+<line x1="152" y1="260" x2="1115" y2="260" stroke="#d4dee5" stroke-width="1"/>
+<text x="127" y="268" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">105</text>
+<text x="56" y="225" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">EUR</text>
+<line x1="152" y1="500" x2="1115" y2="500" stroke="#12304a" stroke-width="2"/>
+<text x="200" y="381" font-size="24" fill="#087c83" font-weight="700" text-anchor="middle">96</text>
+<text x="200" y="538" font-size="24" fill="#193547" font-weight="400" text-anchor="middle">0.64</text>
+<text x="410" y="357" font-size="24" fill="#087c83" font-weight="700" text-anchor="middle">97.5</text>
+<text x="410" y="538" font-size="24" fill="#193547" font-weight="400" text-anchor="middle">0.65</text>
+<text x="620" y="333" font-size="24" fill="#087c83" font-weight="700" text-anchor="middle">99</text>
+<text x="620" y="538" font-size="24" fill="#193547" font-weight="400" text-anchor="middle">0.66</text>
+<text x="830" y="309" font-size="24" fill="#a65d08" font-weight="700" text-anchor="middle">100.5</text>
+<text x="830" y="538" font-size="24" fill="#193547" font-weight="400" text-anchor="middle">0.67</text>
+<text x="1040" y="285" font-size="24" fill="#a65d08" font-weight="700" text-anchor="middle">102</text>
+<text x="1040" y="538" font-size="24" fill="#193547" font-weight="400" text-anchor="middle">0.68</text>
+<polyline points="200,404 410,404 410,380 620,380 620,356 830,356 830,332 1040,332 1040,308" fill="none" stroke="#12304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="404" r="8" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="410" cy="380" r="8" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="620" cy="356" r="8" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="830" cy="332" r="8" fill="#a65d08" stroke="none" stroke-width="2"/>
+<circle cx="1040" cy="308" r="8" fill="#a65d08" stroke="none" stroke-width="2"/>
+<line x1="152" y1="340" x2="1115" y2="340" stroke="#a65d08" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="546" y="284" font-size="24" fill="#a65d08" font-weight="700" text-anchor="start">100 EUR budget</text>
+<text x="56" y="588" font-size="26" fill="#12304a" font-weight="700" text-anchor="start">0.66 × 25 × 6 = 99 EUR ≤ 100 EUR; 0.67 lots would risk 100.50 EUR.</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D04 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D04</text></g>
+</svg>

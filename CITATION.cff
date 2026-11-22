@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reuse or adapt these open educational resources, please cite as below."
+title: "ForexMechanics Educator Pack"
+version: "1.0.0"
+date-released: "2026-10-27"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: "Wasiński"
+    given-names: "Jarosław"
+    website: "https://forexmechanics.com/author/jaroslaw-wasinski/"
+url: "https://forexmechanics.com/educators/"
+keywords:
+  - forex education
+  - risk management
+  - open educational resources
+  - cc-by-4.0
+  - teaching worksheets

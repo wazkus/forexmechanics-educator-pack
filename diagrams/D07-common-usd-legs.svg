@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Three pair names, one shared USD leg</title>
+<desc id="desc">Long EUR/USD at 1.10 has plus 10,000 EUR and minus 11,000 USD legs. Long GBP/USD at 1.25 has plus 10,000 GBP and minus 12,500 USD. Long AUD/USD at 0.65 has plus 10,000 AUD and minus 6,500 USD. Their USD legs total minus 30,000 USD. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D07"><dc:title>Three pair names, one shared USD leg</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D07"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D07 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Three pair names, one shared USD leg</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Each long position is 0.10 lots = 10,000 base-currency units.</text>
+<text x="75" y="228" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">PAIR</text>
+<text x="320" y="228" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">BASE LEG</text>
+<text x="740" y="228" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">USD QUOTE LEG</text>
+<line x1="65" y1="324" x2="1130" y2="324" stroke="#d4dee5" stroke-width="2"/>
+<text x="75" y="295" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">EUR/USD</text>
+<text x="320" y="295" font-size="30" fill="#087c83" font-weight="700" text-anchor="start">+10,000 EUR</text>
+<line x1="600" y1="285" x2="695" y2="285" stroke="#4d6272" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="740" y="295" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">−11,000 USD</text>
+<line x1="65" y1="403" x2="1130" y2="403" stroke="#d4dee5" stroke-width="2"/>
+<text x="75" y="374" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">GBP/USD</text>
+<text x="320" y="374" font-size="30" fill="#087c83" font-weight="700" text-anchor="start">+10,000 GBP</text>
+<line x1="600" y1="364" x2="695" y2="364" stroke="#4d6272" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="740" y="374" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">−12,500 USD</text>
+<line x1="65" y1="482" x2="1130" y2="482" stroke="#d4dee5" stroke-width="2"/>
+<text x="75" y="453" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">AUD/USD</text>
+<text x="320" y="453" font-size="30" fill="#087c83" font-weight="700" text-anchor="start">+10,000 AUD</text>
+<line x1="600" y1="443" x2="695" y2="443" stroke="#4d6272" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="740" y="453" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">−6,500 USD</text>
+<text x="75" y="537" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">SHARED USD LEG</text>
+<text x="740" y="545" font-size="44" fill="#12304a" font-weight="700" text-anchor="start">−30,000 USD</text>
+<text x="56" y="589" font-size="28" fill="#12304a" font-weight="700" text-anchor="start">−11,000 − 12,500 − 6,500 = −30,000 USD exposure</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D07 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D07</text></g>
+</svg>

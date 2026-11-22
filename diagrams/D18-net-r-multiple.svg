@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Keep the initial definition of R fixed</title>
+<desc id="desc">A reference bar of 200 USD is one initial R. A net-result bar of 293 USD is 1.465 times as long. Net R equals 293 USD divided by the original 200 USD price-move risk, giving 1.465R. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D18"><dc:title>Keep the initial definition of R fixed</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D18"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D18 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Keep the initial definition of R fixed</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Original price-move risk: 20 pips × 1.00 lot × 10 USD = 200 USD = 1R.</text>
+<text x="56" y="236" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">COMMON CASH SCALE</text>
+<text x="160" y="282" font-size="26" fill="#12304a" font-weight="700" text-anchor="start">Initial risk reference</text>
+<rect x="160" y="305" width="580" height="53" rx="0" fill="#12304a" stroke="none"/>
+<text x="763" y="342" font-size="27" fill="#12304a" font-weight="700" text-anchor="start">200 USD = 1R</text>
+<text x="160" y="412" font-size="26" fill="#087c83" font-weight="700" text-anchor="start">Completed net result</text>
+<rect x="160" y="435" width="849.7" height="53" rx="0" fill="#087c83" stroke="none"/>
+<text x="160" y="529" font-size="25" fill="#4d6272" font-weight="400" text-anchor="start">293 USD after the stated 7 USD total commission</text>
+<line x1="740" y1="291" x2="740" y2="502" stroke="#4d6272" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="56" y="591" font-size="40" fill="#087c83" font-weight="700" text-anchor="start">293 ÷ 200 = 1.465R net</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D18 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D18</text></g>
+</svg>

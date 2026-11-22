@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">From risk budget to position size</title>
+<desc id="desc">A 10,000 EUR balance at a 1% budget gives 100 EUR. Dividing 100 EUR by 25 pips times 6 EUR per pip per lot gives 0.666666 lots. Rounding down to the 0.01-lot step gives 0.66 lots. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D03"><dc:title>From risk budget to position size</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D03"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D03 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">From risk budget to position size</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Fixed illustrative budget · 25-pip stop · 6 EUR per pip per lot.</text>
+<text x="70" y="242" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">CASH BUDGET</text>
+<text x="70" y="291" font-size="34" fill="#12304a" font-weight="700" text-anchor="start">10,000 EUR × 1% = 100 EUR</text>
+<text x="70" y="354" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">PRICE-MOVE RISK PER LOT</text>
+<text x="70" y="403" font-size="26" fill="#12304a" font-weight="700" text-anchor="start">25 pips × 6 EUR/(pip · lot) = 150 EUR/lot</text>
+<line x1="70" y1="435" x2="680" y2="435" stroke="#d4dee5" stroke-width="2"/>
+<text x="70" y="485" font-size="34" fill="#12304a" font-weight="700" text-anchor="start">100 ÷ 150 = 0.666666… lots</text>
+<line x1="730" y1="390" x2="825" y2="390" stroke="#4d6272" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="985" cy="382" r="116" fill="#eef6f7" stroke="none" stroke-width="2"/>
+<text x="985" y="375" font-size="66" fill="#087c83" font-weight="700" text-anchor="middle">0.66</text>
+<text x="985" y="422" font-size="30" fill="#087c83" font-weight="400" text-anchor="middle">lots</text>
+<text x="985" y="531" font-size="24" fill="#087c83" font-weight="700" text-anchor="middle">0.01-lot step</text>
+<text x="56" y="587" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">The step is applied by rounding down in this fixed-budget example.</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D03 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D03</text></g>
+</svg>

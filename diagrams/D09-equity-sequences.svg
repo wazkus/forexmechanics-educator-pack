@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Same outcomes, different equity paths</title>
+<desc id="desc">Sequence A has three wins then two losses; sequence B is loss, win, loss, win, win. Both start at 10,000 USD and end at 10,781.10 USD, but maximum drawdown is 19% for A and 10.9% for B. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D09"><dc:title>Same outcomes, different equity paths</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D09"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D09 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Same outcomes, different equity paths</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Five net ±1R trades · 10% of current equity per trade is illustrative, not recommended.</text>
+<line x1="170" y1="461.636" x2="1080" y2="461.636" stroke="#d4dee5" stroke-width="1"/>
+<text x="145" y="468.636" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">9,000</text>
+<line x1="170" y1="376.182" x2="1080" y2="376.182" stroke="#d4dee5" stroke-width="1"/>
+<text x="145" y="383.182" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">11,000</text>
+<line x1="170" y1="290.727" x2="1080" y2="290.727" stroke="#d4dee5" stroke-width="1"/>
+<text x="145" y="297.727" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">13,000</text>
+<text x="56" y="223" font-size="22" fill="#4d6272" font-weight="700" text-anchor="start">USD</text>
+<text x="215" y="226" font-size="24" fill="#12304a" font-weight="700" text-anchor="start">A: + + + − −</text>
+<text x="640" y="226" font-size="24" fill="#087c83" font-weight="700" text-anchor="start">B: − + − + +</text>
+<polyline points="170,418.909 352,376.182 534,329.182 716,277.482 898,334.352 1080,385.535" fill="none" stroke="#12304a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="418.909" r="5" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="376.182" r="5" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="534" cy="329.182" r="5" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="716" cy="277.482" r="5" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="898" cy="334.352" r="5" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="1080" cy="385.535" r="5" fill="#12304a" stroke="none" stroke-width="2"/>
+<polyline points="170,418.909 352,461.636 534,423.182 716,465.482 898,427.412 1080,385.535" fill="none" stroke="#087c83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="418.909" r="5" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="461.636" r="5" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="534" cy="423.182" r="5" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="716" cy="465.482" r="5" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="898" cy="427.412" r="5" fill="#087c83" stroke="none" stroke-width="2"/>
+<circle cx="1080" cy="385.535" r="5" fill="#087c83" stroke="none" stroke-width="2"/>
+<line x1="170" y1="493" x2="1080" y2="493" stroke="#12304a" stroke-width="2"/>
+<text x="170" y="526" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">0</text>
+<text x="352" y="526" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">1</text>
+<text x="534" y="526" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">2</text>
+<text x="716" y="526" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">3</text>
+<text x="898" y="526" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">4</text>
+<text x="1080" y="526" font-size="22" fill="#4d6272" font-weight="400" text-anchor="middle">5</text>
+<text x="56" y="571" font-size="30" fill="#12304a" font-weight="700" text-anchor="start">End: 10,781.10 USD</text>
+<text x="630" y="571" font-size="30" fill="#087c83" font-weight="700" text-anchor="start">Max DD: A 19% · B 10.9%</text>
+<text x="56" y="605" font-size="22" fill="#4d6272" font-weight="400" text-anchor="start">Trade number →   No cash flows, extra costs or execution variation.</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D09 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D09</text></g>
+</svg>

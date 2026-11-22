@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Drawdown is measured from the previous peak</title>
+<desc id="desc">The equity path rises from 10,000 through 11,000 and 12,100 to 13,310 USD, then falls to 11,979 and 10,781.10 USD. The peak-to-trough loss is 2,528.90 USD, or 19% of the peak. All numeric data are hypothetical educational inputs, not recommendations.</desc>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D10"><dc:title>Drawdown is measured from the previous peak</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D10"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
+<g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D10 / FOREX MECHANICS</text>
+<text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Drawdown is measured from the previous peak</text>
+<text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Sequence A · the account first reaches 13,310 USD, then falls to 10,781.10 USD.</text>
+<line x1="150" y1="445.667" x2="1035" y2="445.667" stroke="#d4dee5" stroke-width="1"/>
+<text x="130" y="452.667" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">10,000</text>
+<line x1="150" y1="340.333" x2="1035" y2="340.333" stroke="#d4dee5" stroke-width="1"/>
+<text x="130" y="347.333" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">12,000</text>
+<line x1="150" y1="235" x2="1035" y2="235" stroke="#d4dee5" stroke-width="1"/>
+<text x="130" y="242" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">14,000</text>
+<polyline points="150,445.667 327,393 504,335.067 681,271.34 858,341.439 1035,404.529" fill="none" stroke="#12304a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="445.667" r="6" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="327" cy="393" r="6" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="504" cy="335.067" r="6" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="271.34" r="6" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="858" cy="341.439" r="6" fill="#12304a" stroke="none" stroke-width="2"/>
+<circle cx="1035" cy="404.529" r="6" fill="#12304a" stroke="none" stroke-width="2"/>
+<line x1="681" y1="271.34" x2="1105" y2="271.34" stroke="#087c83" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="1035" y1="404.529" x2="1105" y2="404.529" stroke="#a65d08" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="1100" y1="271.34" x2="1100" y2="404.529" stroke="#4d6272" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="681" y="247.34" font-size="26" fill="#087c83" font-weight="700" text-anchor="middle">13,310 peak</text>
+<text x="970" y="345" font-size="38" fill="#a65d08" font-weight="700" text-anchor="start">19%</text>
+<text x="1035" y="449.529" font-size="26" fill="#12304a" font-weight="700" text-anchor="middle">10,781.10</text>
+<text x="56" y="553" font-size="32" fill="#12304a" font-weight="700" text-anchor="start">(13,310 − 10,781.10) ÷ 13,310 = 19%</text>
+<text x="56" y="593" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">The denominator is the prior peak, not the original 10,000 USD.</text>
+<line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D10 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D10</text></g>
+</svg>

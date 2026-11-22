@@ -1,0 +1,271 @@
+[
+  {
+    "id": "D01",
+    "title": "Anatomy of one pip",
+    "file": "/educators/releases/1.0.0/diagrams/D01-pip-anatomy.svg",
+    "alt": "EUR/USD moves from 1.0842 to 1.0843, a change of 0.0001 USD per EUR, equal to one pip. A 100,000 EUR lot changes by 10 USD.",
+    "caption": "One pip is a price increment. Its cash value also depends on contract size and account currency.",
+    "caseIds": [
+      "jpy-position"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D01",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D02",
+    "title": "Convert a JPY pip into EUR",
+    "file": "/educators/releases/1.0.0/diagrams/D02-jpy-pip-conversion.svg",
+    "alt": "A 0.01 JPY-per-USD pip times 100,000 USD per lot produces 1,000 JPY per pip per lot. At 0.006 EUR per JPY, this is 6 EUR per pip per lot.",
+    "caption": "Carry the units through the calculation before converting the quote-currency pip value into the account currency.",
+    "caseIds": [
+      "jpy-position"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D02",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D03",
+    "title": "From risk budget to position size",
+    "file": "/educators/releases/1.0.0/diagrams/D03-risk-budget-position.svg",
+    "alt": "A 10,000 EUR balance at a 1% budget gives 100 EUR. Dividing 100 EUR by 25 pips times 6 EUR per pip per lot gives 0.666666 lots. Rounding down to the 0.01-lot step gives 0.66 lots.",
+    "caption": "Divide the cash budget by risk per lot; apply the volume step after calculating the unrounded size.",
+    "caseIds": [
+      "jpy-position"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D03",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D04",
+    "title": "The lot step can cross a cash budget",
+    "file": "/educators/releases/1.0.0/diagrams/D04-lot-step-rounding.svg",
+    "alt": "The 0.01-lot steps from 0.64 to 0.68 create risks of 96, 97.50, 99, 100.50 and 102 EUR. The 100 EUR budget lies between 0.66 and 0.67 lots; 0.66 lots risks 99 EUR.",
+    "caption": "Theoretical size is 0.666666 lots. A 0.67-lot rounded-up position exceeds the hypothetical 100 EUR budget.",
+    "caseIds": [
+      "jpy-position"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D04",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D05",
+    "title": "A gross edge can disappear after costs",
+    "file": "/educators/releases/1.0.0/diagrams/D05-gross-net-expectancy.svg",
+    "alt": "Win contribution is 0.45 times 1.8, or 0.81R. Loss contribution is minus 0.55R. Gross expectancy is 0.26R, then 0.30R costs leave minus 0.04R per trade.",
+    "caption": "Costs are deducted once per trade from these explicitly gross payoffs; an already-net journal requires different treatment.",
+    "caseIds": [
+      "execution-costs"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D05",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D06",
+    "title": "Break-even win rate includes costs",
+    "file": "/educators/releases/1.0.0/diagrams/D06-break-even-winrate.svg",
+    "alt": "A line of net expectancy versus win rate crosses zero at 46.43%. The break-even rate equals (1R loss plus 0.30R cost) divided by (1.8R win plus 1R loss). At 45%, net expectancy is minus 0.04R.",
+    "caption": "Break-even is a model threshold, not a forecast of the win rate a trader or strategy will achieve.",
+    "caseIds": [
+      "execution-costs"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D06",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D07",
+    "title": "Three pair names, one shared USD leg",
+    "file": "/educators/releases/1.0.0/diagrams/D07-common-usd-legs.svg",
+    "alt": "Long EUR/USD at 1.10 has plus 10,000 EUR and minus 11,000 USD legs. Long GBP/USD at 1.25 has plus 10,000 GBP and minus 12,500 USD. Long AUD/USD at 0.65 has plus 10,000 AUD and minus 6,500 USD. Their USD legs total minus 30,000 USD.",
+    "caption": "Signed currency legs reveal a common USD direction. These exposure units are neither a borrowed cash balance nor a maximum-loss amount.",
+    "caseIds": [
+      "usd-concentration"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D07",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D08",
+    "title": "Exposure and stop budgets measure different things",
+    "file": "/educators/releases/1.0.0/diagrams/D08-exposure-stop-budget.svg",
+    "alt": "The common quote-currency leg is minus 30,000 USD exposure. Three separate 100 USD planned stop-loss budgets total 300 USD. The two quantities answer different questions and neither is a guaranteed worst-case portfolio loss.",
+    "caption": "Currency direction, planned price-move loss and execution uncertainty require separate interpretations.",
+    "caseIds": [
+      "usd-concentration"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D08",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D09",
+    "title": "Same outcomes, different equity paths",
+    "file": "/educators/releases/1.0.0/diagrams/D09-equity-sequences.svg",
+    "alt": "Sequence A has three wins then two losses; sequence B is loss, win, loss, win, win. Both start at 10,000 USD and end at 10,781.10 USD, but maximum drawdown is 19% for A and 10.9% for B.",
+    "caption": "The order of the same multiplicative returns leaves this endpoint unchanged while changing peak-to-trough drawdown.",
+    "caseIds": [
+      "backtest-sequence"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D09",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D10",
+    "title": "Drawdown is measured from the previous peak",
+    "file": "/educators/releases/1.0.0/diagrams/D10-peak-drawdown.svg",
+    "alt": "The equity path rises from 10,000 through 11,000 and 12,100 to 13,310 USD, then falls to 11,979 and 10,781.10 USD. The peak-to-trough loss is 2,528.90 USD, or 19% of the peak.",
+    "caption": "A positive result versus the starting account can coexist with a material drawdown from an intermediate high.",
+    "caseIds": [
+      "backtest-sequence"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D10",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D11",
+    "title": "Five records are not five completed trades",
+    "file": "/educators/releases/1.0.0/diagrams/D11-journal-record-cleaning.svg",
+    "alt": "The table keeps completed trades A-01 at plus 1R, B-02 at minus 1R and D-04 at plus 2R. It excludes an explicitly known duplicate B-02 and a planned C-03 target of plus 2R. Three of five records are valid completed observations.",
+    "caption": "Valid sample: three unique completed trades. Their realised net mean is (1 − 1 + 2) / 3 = 0.667R.",
+    "caseIds": [
+      "journal-quality"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D11",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D12",
+    "title": "A target and a realised outcome are different fields",
+    "file": "/educators/releases/1.0.0/diagrams/D12-planned-completed-states.svg",
+    "alt": "A trade moves through planned, open, partially closed and fully closed states. A planned plus 2R target is distinct from a fully closed plus 2R realised result even when the numbers happen to match.",
+    "caption": "A completed-trade performance sample needs the defined completed record and realised outcome, not an unexecuted target.",
+    "caseIds": [
+      "journal-quality"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D12",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D13",
+    "title": "Account margin arithmetic",
+    "file": "/educators/releases/1.0.0/diagrams/D13-margin-arithmetic.svg",
+    "alt": "New notional is 0.50 times 100,000 times 1.10, or 55,000 USD. At 30:1, new margin is 1,833.33 USD. Equity 5,000 minus existing margin 1,000 minus new margin 1,833.33 leaves free margin 2,166.67 USD.",
+    "caption": "Equity is held fixed on entry. The simplified model excludes broker tiers, offsets, entry costs and close-out rules.",
+    "caseIds": [
+      "margin-risk"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D13",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D14",
+    "title": "Margin is collateral, not a loss budget",
+    "file": "/educators/releases/1.0.0/diagrams/D14-margin-loss-budget.svg",
+    "alt": "The collateral calculation is 55,000 USD notional divided by 30, giving 1,833.33 USD margin. Separately, a 20-pip planned move times 0.50 lots times 10 USD per pip per lot gives a 100 USD planned price-move loss.",
+    "caption": "At a fixed position size, changing leverage changes this margin calculation; it does not change the cash value of the same price move.",
+    "caseIds": [
+      "margin-risk"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D14",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D15",
+    "title": "A stop trigger is not a guaranteed fill",
+    "file": "/educators/releases/1.0.0/diagrams/D15-adverse-fill.svg",
+    "alt": "Entry is 1.1000, planned stop is 1.0980 at 20 pips adverse, and actual fill is 1.0965 at 35 pips adverse. The full price-move loss is 35 times 0.50 times 10, or 175 USD; commission is 3.50 USD, giving total loss 178.50 USD.",
+    "caption": "The 35-pip entry-to-fill distance includes the planned 20 pips. Do not add them again or deduct a separately imagined spread.",
+    "caseIds": [
+      "gap-execution"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D15",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D16",
+    "title": "A 25% loss needs a 33.33% recovery",
+    "file": "/educators/releases/1.0.0/diagrams/D16-drawdown-recovery.svg",
+    "alt": "Starting capital 10,000 USD loses 2,500 USD, a 25% decline, leaving 7,500 USD. Gaining the same 2,500 from 7,500 requires 33.33% to return to 10,000 USD.",
+    "caption": "Recovery percentage is measured from the remaining capital, with no deposits, withdrawals or forecast of attainable return.",
+    "caseIds": [
+      "drawdown-recovery"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D16",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D17",
+    "title": "Weight every partial exit by its volume",
+    "file": "/educators/releases/1.0.0/diagrams/D17-weighted-partial-exit.svg",
+    "alt": "One lot splits into two half-lot exits. The first half at plus 20 pips earns 100 USD; the second at plus 40 pips earns 200 USD. Their 300 USD gross total minus one 7 USD commission equals 293 USD net.",
+    "caption": "Each exit applies to half the original position. The stated 7 USD is the total round-trip charge, deducted once.",
+    "caseIds": [
+      "partial-exit"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D17",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D18",
+    "title": "Keep the initial definition of R fixed",
+    "file": "/educators/releases/1.0.0/diagrams/D18-net-r-multiple.svg",
+    "alt": "A reference bar of 200 USD is one initial R. A net-result bar of 293 USD is 1.465 times as long. Net R equals 293 USD divided by the original 200 USD price-move risk, giving 1.465R.",
+    "caption": "Here 1R is defined before commission. Keep that stated denominator fixed when expressing the completed partial-exit result.",
+    "caseIds": [
+      "partial-exit"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D18",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D19",
+    "title": "Selected training is not untouched evaluation",
+    "file": "/educators/releases/1.0.0/diagrams/D19-training-heldout.svg",
+    "alt": "A 10 by 10 grid represents 100 training variations, with one selected at plus 0.40R mean. A separate held-out bar chart shows plus 1, minus 1, minus 1, plus 0.5 and minus 1R. Their total minus 1.5R divided by five gives an observed minus 0.30R mean.",
+    "caption": "Training selection and the descriptive mean of five invented held-out outcomes are separate statistics; neither establishes future expectancy.",
+    "caseIds": [
+      "out-of-sample"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D19",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "D20",
+    "title": "Decision → calculation → consequence → explanation",
+    "file": "/educators/releases/1.0.0/diagrams/D20-learning-cycle.svg",
+    "alt": "A four-step learning cycle: decide which measure and units apply; calculate the specified result; inspect its consequence; explain the assumptions and limits. An arrow returns from explanation to decision for another practice case.",
+    "caption": "The cycle checks understanding of a worked example. It does not establish readiness to trade real money.",
+    "caseIds": [
+      "jpy-position",
+      "execution-costs",
+      "usd-concentration",
+      "backtest-sequence",
+      "journal-quality",
+      "margin-risk",
+      "gap-execution",
+      "drawdown-recovery",
+      "partial-exit",
+      "out-of-sample"
+    ],
+    "sourceUrl": "https://forexmechanics.com/educators/#D20",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0.0"
+  }
+]
