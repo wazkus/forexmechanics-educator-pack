@@ -1,0 +1,25 @@
+Forex Educator Pack: what changed
+
+1.0.1 - 23 December 2026
+- No answer changed. All ten results are the same as in 1.0.0.
+- Lesson plans: learners now try each exercise before the diagrams, because
+  most diagrams show the answer. Each plan states what learners need to know,
+  gives expected answers and fills two pages.
+- New for each lesson: a PDF with the two student sheets, a PDF with the plan
+  and answers, and slides.
+- Student sheets: short definitions of the words used, and tables to fill in
+  for E03, E04, E05 and E09. The link to the online answers was removed.
+- D01 now belongs to lesson L01.
+- Answers are written the way the exercises ask for them, for example
+  2,166.67 USD instead of 2166.666667 USD. A list of all ten answers was added.
+- E06 states the formula for free margin. E09 shows how 1R is calculated.
+- D03, D04, D16 and D18: clearer rounding and units.
+- D04, D06, D14 and D15: labels moved so that no line crosses them.
+- Embed codes for nine calculators instead of three. They fit their height to
+  the content.
+- Shorter credit line, and a clear permission to embed the calculators.
+- PDF files are tagged for screen readers.
+
+1.0.0 - 27 October 2026
+- First version. Still available at
+  https://forexmechanics.com/educators/releases/1.0.0/

@@ -2,10 +2,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:fm="https://forexmechanics.com/schema/" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
 <title id="title">Decision → calculation → consequence → explanation</title>
 <desc id="desc">A four-step learning cycle: decide which measure and units apply; calculate the specified result; inspect its consequence; explain the assumptions and limits. An arrow returns from explanation to decision for another practice case. All numeric data are hypothetical educational inputs, not recommendations.</desc>
-<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D20"><dc:title>Decision → calculation → consequence → explanation</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D20"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.0</fm:version></cc:Work></rdf:RDF></metadata>
+<metadata><rdf:RDF><cc:Work rdf:about="https://forexmechanics.com/educators/#D20"><dc:title>Decision → calculation → consequence → explanation</dc:title><dc:creator><cc:Agent><dc:title>ForexMechanics</dc:title></cc:Agent></dc:creator><dc:source rdf:resource="https://forexmechanics.com/educators/#D20"/><dc:format>image/svg+xml</dc:format><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><fm:version>1.0.1</fm:version></cc:Work></rdf:RDF></metadata>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4d6272"/></marker></defs>
 <g font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="720" rx="0" fill="#ffffff" stroke="none"/>
-<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D20 / FOREX MECHANICS</text>
+<text x="56" y="74" font-size="22" fill="#12304a" font-weight="700" text-anchor="start">D20 / ForexMechanics</text>
 <text x="56" y="125" font-size="40" fill="#12304a" font-weight="700" text-anchor="start">Decision → calculation → consequence → explanation</text>
 <text x="56" y="167" font-size="24" fill="#4d6272" font-weight="400" text-anchor="start">Four linked steps make the reasoning inspectable.</text>
 <circle cx="183" cy="281" r="45" fill="#12304a" stroke="none" stroke-width="2"/>
@@ -36,6 +36,6 @@
 <text x="600" y="553" font-size="25" fill="#087c83" font-weight="700" text-anchor="middle">Repeat with another case; revisit the assumptions.</text>
 <text x="56" y="599" font-size="25" fill="#12304a" font-weight="700" text-anchor="start">Correct practice answers do not establish readiness to risk real money.</text>
 <line x1="56" y1="622" x2="1144" y2="622" stroke="#d4dee5" stroke-width="2"/>
-<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D20 · CC BY 4.0 · v1.0.0 · All numeric data hypothetical</text>
+<text x="56" y="659" font-size="22" fill="#12304a" font-weight="400" text-anchor="start">ForexMechanics · D20 · CC BY 4.0 · v1.0.1 · All numeric data hypothetical</text>
 <text x="1144" y="74" font-size="22" fill="#4d6272" font-weight="400" text-anchor="end">forexmechanics.com/educators/#D20</text></g>
 </svg>

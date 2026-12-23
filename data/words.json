@@ -1,0 +1,122 @@
+{
+  "pip": {
+    "term": "Pip",
+    "definition": "The usual small step in a price: 0.0001 for most pairs, 0.01 for pairs quoted in yen.",
+    "href": "/glossary/pip/"
+  },
+  "pip-value": {
+    "term": "Pip value",
+    "definition": "What one pip is worth in money for a given trade size.",
+    "href": "/tools/pip-calculator/"
+  },
+  "lot": {
+    "term": "Lot",
+    "definition": "The unit of trade size. In these exercises one lot is 100,000 units of the first currency in the pair.",
+    "href": "/glossary/lot/"
+  },
+  "risk-budget": {
+    "term": "Risk budget",
+    "definition": "The most the plan allows a trade to lose if the price reaches the stop.",
+    "href": "/risk-management/position-sizing/"
+  },
+  "stop-loss": {
+    "term": "Stop-loss",
+    "definition": "An order to close a trade if the price reaches a set level. The price you get can be worse than that level.",
+    "href": "/glossary/stop-loss/"
+  },
+  "margin": {
+    "term": "Margin",
+    "definition": "Part of the account set aside as security while a trade is open. It is not a fee and not a loss limit.",
+    "href": "/glossary/margin/"
+  },
+  "notional": {
+    "term": "Notional",
+    "definition": "The full size of a trade in money: the number of units times the price.",
+    "href": "/glossary/notional-value/"
+  },
+  "free-margin": {
+    "term": "Free margin",
+    "definition": "Equity less the margin already in use. Equity is the account balance plus or minus the result of open trades.",
+    "href": "/glossary/free-margin/"
+  },
+  "r": {
+    "term": "R",
+    "definition": "The money risked at the original stop. A gain of twice that amount is +2R; losing all of it is -1R.",
+    "href": "/glossary/r-multiple/"
+  },
+  "expectancy": {
+    "term": "Expectancy",
+    "definition": "The average result per trade, counting wins and losses.",
+    "href": "/glossary/expectancy/"
+  },
+  "gross-net": {
+    "term": "Gross and net",
+    "definition": "Gross is before costs. Net is after costs.",
+    "href": "/tools/trading-costs/"
+  },
+  "slippage": {
+    "term": "Slippage",
+    "definition": "The difference between the price you expected and the price you got.",
+    "href": "/glossary/slippage/"
+  },
+  "fill": {
+    "term": "Fill",
+    "definition": "The price at which an order was actually carried out.",
+    "href": "/glossary/fill/"
+  },
+  "commission": {
+    "term": "Commission",
+    "definition": "A fee the broker charges for a trade. A round-trip commission covers both opening and closing.",
+    "href": "/glossary/commission/"
+  },
+  "base-currency": {
+    "term": "Base currency",
+    "definition": "The first currency in a pair name: the one that is bought or sold.",
+    "href": "/glossary/base-currency/"
+  },
+  "quote-currency": {
+    "term": "Quote currency",
+    "definition": "The second currency in a pair name: the one the price is stated in.",
+    "href": "/glossary/quote-currency/"
+  },
+  "currency-leg": {
+    "term": "Currency leg",
+    "definition": "One of the two sides of a forex trade: an amount of the base currency or the opposite amount of the quote currency.",
+    "href": "/tools/portfolio-exposure/"
+  },
+  "partial-exit": {
+    "term": "Partial exit",
+    "definition": "Closing part of a trade and keeping the rest open.",
+    "href": "/tools/decision-lab/#case=partial-exit"
+  },
+  "drawdown": {
+    "term": "Drawdown",
+    "definition": "The fall from an earlier high in the account to a later low, usually as a percentage of that high.",
+    "href": "/glossary/drawdown/"
+  },
+  "running-peak": {
+    "term": "Running peak",
+    "definition": "The highest account value reached so far, including the starting amount.",
+    "href": "/risk-management/drawdown-killswitch/"
+  },
+  "trading-journal": {
+    "term": "Trading journal",
+    "definition": "A record of trades: the plan, the result and notes.",
+    "href": "/glossary/trading-journal/"
+  },
+  "realised-result": {
+    "term": "Realised result",
+    "definition": "The result of a trade, or part of a trade, that has been closed.",
+    "href": "/traders-workshop/journal-metrics/"
+  },
+  "training-data": {
+    "term": "Training data",
+    "definition": "The past trades used to choose or adjust the rules.",
+    "href": "/traders-workshop/backtesting-forward-testing/"
+  },
+  "holdout-data": {
+    "term": "Holdout data",
+    "definition": "Trades kept aside and looked at only after the rules are fixed. Also called out-of-sample or unseen data.",
+    "href": "/traders-workshop/backtesting-forward-testing/"
+  }
+}

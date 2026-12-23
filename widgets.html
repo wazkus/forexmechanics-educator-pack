@@ -1,4 +1,118 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Calculator widget snippets | ForexMechanics</title><link rel="stylesheet" href="pack.css"></head><body><header>ForexMechanics Educator Pack v1.0.0 | 27 October 2026 | CC BY 4.0<br><a href="https://forexmechanics.com/educators/">https://forexmechanics.com/educators/</a></header><nav><a href="index.html">Pack home</a><a href="student-workbook.html">Student workbook</a><a href="teachers-guide.html">Teacher answers</a><a href="lesson-plans.html">Lesson plans</a><a href="diagrams.html">Diagrams</a><a href="widgets.html">Widgets</a></nav><main><h1>Calculator widget snippets</h1><p>Hosted widgets need an internet connection and a web page or LMS that permits iframes. These snippets permit embedding; calculator application source is outside the pack license. The hosted tools follow <a href="https://forexmechanics.com/privacy/">ForexMechanics privacy policy</a>. Adjust the fixed height to your layout.</p><h2>Pip value</h2><pre>&lt;iframe src=&quot;https://forexmechanics.com/tools/pip-calculator/embed/&quot; title=&quot;ForexMechanics Pip value calculator&quot; style=&quot;width:100%;height:720px;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
-&lt;p&gt;Calculator by &lt;a href=&quot;https://forexmechanics.com/tools/pip-calculator/&quot;&gt;ForexMechanics&lt;/a&gt;.&lt;/p&gt;</pre><h2>Position size</h2><pre>&lt;iframe src=&quot;https://forexmechanics.com/tools/position-size-calculator/embed/&quot; title=&quot;ForexMechanics Position size calculator&quot; style=&quot;width:100%;height:720px;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
-&lt;p&gt;Calculator by &lt;a href=&quot;https://forexmechanics.com/tools/position-size-calculator/&quot;&gt;ForexMechanics&lt;/a&gt;.&lt;/p&gt;</pre><h2>Trading costs</h2><pre>&lt;iframe src=&quot;https://forexmechanics.com/tools/trading-costs/embed/&quot; title=&quot;ForexMechanics Trading costs calculator&quot; style=&quot;width:100%;height:720px;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
-&lt;p&gt;Calculator by &lt;a href=&quot;https://forexmechanics.com/tools/trading-costs/&quot;&gt;ForexMechanics&lt;/a&gt;.&lt;/p&gt;</pre></main><footer><p>ForexMechanics. Forex Educator Pack, version 1.0.0 (27 October 2026). https://forexmechanics.com/educators/ . CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Changes: [describe your changes, or state unchanged]. Provided as-is.</p><p>All numerical data are hypothetical. Materials provided as-is without warranties. <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> applies only to the pack materials identified in <a href="LICENSE.txt">the license notice</a>. The rest of the website, calculator code and trademark rights are outside this license.</p></footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Calculators to embed | ForexMechanics</title><link rel="stylesheet" href="pack.css"></head><body><header class="top"><nav aria-label="Pack"><a href="index.html">Pack home</a><a href="lesson-plans.html">Lesson plans</a><a href="student-workbook.html">Student workbook</a><a href="teachers-guide.html">Worked answers</a><a href="diagrams.html">Diagrams</a><a href="widgets.html" aria-current="page">Calculators</a></nav><h1>Calculators to embed</h1><p>Anyone may embed these nine calculators, without asking, as long as the ForexMechanics link inside the calculator stays. They need an internet connection and follow the <a href="https://forexmechanics.com/privacy/">privacy policy</a>.</p><p>The script fits the height to the content. If your learning platform removes scripts, paste only the <code>iframe</code> line; the calculator then scrolls inside its frame on small screens. The calculators themselves are not part of the CC BY 4.0 license.</p></header><main><section><h2>Position size calculator</h2><p>Use it with E01.</p><pre>&lt;iframe id="fm-position-size-calculator" src="https://forexmechanics.com/tools/position-size-calculator/embed/" width="100%" height="1080" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Position size calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-position-size-calculator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Pip value calculator</h2><p>Use it with E01 and E06.</p><pre>&lt;iframe id="fm-pip-calculator" src="https://forexmechanics.com/tools/pip-calculator/embed/" width="100%" height="880" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Pip value calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-pip-calculator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Margin calculator</h2><p>Use it with E06.</p><pre>&lt;iframe id="fm-margin-calculator" src="https://forexmechanics.com/tools/margin-calculator/embed/" width="100%" height="960" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Margin calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-margin-calculator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Trading cost calculator</h2><p>Use it with E02.</p><pre>&lt;iframe id="fm-trading-costs" src="https://forexmechanics.com/tools/trading-costs/embed/" width="100%" height="800" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Trading cost calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-trading-costs');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Expectancy calculator</h2><p>Use it with E02.</p><pre>&lt;iframe id="fm-expectancy-calculator" src="https://forexmechanics.com/tools/expectancy-calculator/embed/" width="100%" height="640" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Expectancy calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-expectancy-calculator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Drawdown recovery calculator</h2><p>Use it with E08.</p><pre>&lt;iframe id="fm-drawdown-calculator" src="https://forexmechanics.com/tools/drawdown-calculator/embed/" width="100%" height="440" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Drawdown recovery calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-drawdown-calculator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Monte Carlo risk-of-ruin simulator</h2><p>Extends E04: many random runs of wins and losses.</p><pre>&lt;iframe id="fm-monte-carlo-simulator" src="https://forexmechanics.com/tools/monte-carlo-simulator/embed/" width="100%" height="740" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Monte Carlo risk-of-ruin simulator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-monte-carlo-simulator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Prop firm challenge calculator</h2><p>Extends L04: loss limits set by a rule.</p><pre>&lt;iframe id="fm-prop-challenge-calculator" src="https://forexmechanics.com/tools/prop-challenge-calculator/embed/" width="100%" height="940" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Prop firm challenge calculator by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-prop-challenge-calculator');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section><section><h2>Forex market hours clock</h2><p>Shows which trading sessions are open now.</p><pre>&lt;iframe id="fm-forex-market-hours" src="https://forexmechanics.com/tools/forex-market-hours/embed/" width="100%" height="780" style="max-width:580px;border:1px solid #e2e5eb;border-radius:8px" title="Forex market hours clock by ForexMechanics" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+(function () {
+  var frame = document.getElementById('fm-forex-market-hours');
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://forexmechanics.com' || !frame || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || data.type !== 'fm-calculator-height' || typeof data.height !== 'number' || !Number.isFinite(data.height)) return;
+    var height = Math.ceil(data.height);
+    if (height &lt; 200 || height &gt; 3000) return;
+    frame.style.height = height + 'px';
+  });
+})();
+&lt;/script&gt;</pre></section></main><footer class="foot"><p>Forex Educator Pack, version 1.0.1, 23 December 2026. Source: <a href="https://forexmechanics.com/educators/">https://forexmechanics.com/educators/</a></p><p>The pack materials are licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and provided as-is, without warranties. The rest of the website, its code and its name are not included. See <a href="LICENSE.txt">the license notice</a>.</p></footer></body></html>

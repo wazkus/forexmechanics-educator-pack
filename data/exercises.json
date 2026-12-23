@@ -5,7 +5,7 @@
     "title": "Sizing a yen pair for a euro account",
     "objective": "Convert the pip value to the account currency and choose a tradable volume within a fixed risk budget.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. An account holds 10,000 EUR and permits a planned price-move risk of 1% of that balance on one USD/JPY position.",
+      "All numbers are invented. An account holds 10,000 EUR and permits a planned price-move risk of 1% of that balance on one USD/JPY position.",
       "Use a 100,000 USD contract per lot, a pip size of 0.01 JPY per USD and a fixed conversion rate of 1 JPY = 0.006 EUR. The stop is 25 pips from entry.",
       "The allowed volume step and minimum are both 0.01 lots. Spread, commission, slippage and all other additional costs are zero in this model.",
       "Calculate the maximum allowed lot size. Apply the volume rule without exceeding the risk budget and show the units at each conversion."
@@ -19,7 +19,8 @@
         "Pip value per lot = 100,000 × 0.01 = 1,000 JPY; 1,000 × 0.006 = 6 EUR.",
         "Risk per lot = 25 × 6 = 150 EUR. Theoretical volume = 100 / 150 = 0.666666… lots.",
         "Round down to 0.66 lots. Planned price-move loss = 0.66 × 150 = 99 EUR."
-      ]
+      ],
+      "display": "0.66 lots"
     },
     "correctDecision": "Calculate the pip value in JPY, convert it to EUR, divide the EUR risk budget by the EUR loss per lot, and round the volume down to the allowed step.",
     "explanation": [
@@ -48,7 +49,24 @@
     "assumptions": [
       "All numbers are synthetic. The supplied JPY-to-EUR rate is fixed for the exercise.",
       "Linear 100,000-unit FX contract; 0.01 JPY pip; zero spread, slippage and commission."
-    ]
+    ],
+    "page": 1,
+    "task": "What is the largest lot size that stays within the risk budget?",
+    "given": [
+      "Account: 10,000 EUR. Planned risk: 1% of it",
+      "Pair: USD/JPY. One lot = 100,000 USD, one pip = 0.01 JPY",
+      "1 JPY = 0.006 EUR",
+      "Stop: 25 pips from entry",
+      "Lot sizes go up in steps of 0.01. No other costs"
+    ],
+    "words": [
+      "pip",
+      "lot",
+      "pip-value",
+      "risk-budget",
+      "stop-loss"
+    ],
+    "worksheetTable": null
   },
   {
     "id": "E02",
@@ -56,7 +74,7 @@
     "title": "Execution costs and net expectancy",
     "objective": "Convert a pip cost into R and deduct an additional cost consistently from before-cost expectancy.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. A two-average trade model has a 45% win rate, an average gross winner of +1.8R and an average gross loser of -1R.",
+      "All numbers are invented. A two-average trade model has a 45% win rate, an average gross winner of +1.8R and an average gross loser of -1R.",
       "Define 1R as the monetary risk of a 5-pip adverse price move at the unchanged position size. An additional average execution cost of 1.5 pips applies to every trade, whether it wins or loses.",
       "The reported winners and losers are before this cost. There are no other additional costs, and the supplied averages remain fixed for this arithmetic exercise.",
       "Calculate net expectancy in R per trade. Include the sign of the result and show both gross expectancy and the cost expressed in R."
@@ -69,7 +87,8 @@
         "Gross expectancy = 0.45 × 1.8 − 0.55 × 1 = 0.26R.",
         "Additional cost = 1.5 / 5 = 0.30R per trade.",
         "Net expectancy = 0.26 − 0.30 = −0.04R per trade."
-      ]
+      ],
+      "display": "-0.04R per trade"
     },
     "correctDecision": "Convert the additional cost from pips to R and subtract it once from gross expectancy; it applies to winners and losers.",
     "explanation": [
@@ -98,7 +117,22 @@
     "assumptions": [
       "Synthetic two-average outcome model with constant inputs; not a forecast.",
       "The 1.5-pip cost is additional, charged on every trade and not already in the payoffs."
-    ]
+    ],
+    "page": 2,
+    "task": "What is the average result per trade after costs, in R?",
+    "given": [
+      "45% of trades win, +1.8R on average",
+      "The other 55% lose, -1R on average",
+      "1R = the money risked on a 5-pip move",
+      "Extra cost: 1.5 pips on every trade, not yet deducted"
+    ],
+    "words": [
+      "r",
+      "expectancy",
+      "gross-net",
+      "pip"
+    ],
+    "worksheetTable": null
   },
   {
     "id": "E03",
@@ -106,7 +140,7 @@
     "title": "Shared dollar exposure",
     "objective": "Calculate signed currency legs and distinguish common currency exposure from planned stop-loss budgets.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. A USD account with 10,000 USD equity holds three long positions: 0.10 lots EUR/USD, 0.10 lots GBP/USD and 0.10 lots AUD/USD.",
+      "All numbers are invented. A USD account with 10,000 USD equity holds three long positions: 0.10 lots EUR/USD, 0.10 lots GBP/USD and 0.10 lots AUD/USD.",
       "Each standard lot contains 100,000 base-currency units. At one illustrative instant, EUR/USD is 1.10 USD per EUR, GBP/USD is 1.25 USD per GBP and AUD/USD is 0.65 USD per AUD.",
       "Represent each position as a positive base-currency leg and a negative USD quote-currency leg. These are exposure units, not literal account cash balances. Each position also has a separately stipulated 100 USD planned stop-loss budget, with zero additional costs.",
       "Calculate the signed combined USD quote-currency exposure. Use a minus sign for a short USD leg. Keep this quantity separate from the stop-loss budgets."
@@ -121,7 +155,8 @@
         "GBP/USD USD leg = −10,000 × 1.25 = −12,500 USD.",
         "AUD/USD USD leg = −10,000 × 0.65 = −6,500 USD.",
         "Net USD leg = −11,000 − 12,500 − 6,500 = −30,000 USD."
-      ]
+      ],
+      "display": "-30,000 USD exposure"
     },
     "correctDecision": "All three long base/USD positions contain negative USD legs, so the portfolio shares one dollar direction. Currency exposure and the sum of planned stop-loss budgets are separate measures.",
     "explanation": [
@@ -146,7 +181,35 @@
     "assumptions": [
       "Synthetic prices and positions; all conversion rates refer to one illustrative instant.",
       "The three 100 USD stop budgets are stipulated separately. Currency exposure is not a cash balance or a loss bound."
-    ]
+    ],
+    "page": 3,
+    "task": "What is the total USD leg of the three positions, with its sign?",
+    "given": [
+      "Long 0.10 lots each of EUR/USD, GBP/USD and AUD/USD",
+      "Prices: 1.10, 1.25 and 0.65",
+      "One lot = 100,000 units of the first currency",
+      "Planned loss at the stop: 100 USD per position"
+    ],
+    "words": [
+      "base-currency",
+      "quote-currency",
+      "currency-leg",
+      "lot"
+    ],
+    "worksheetTable": {
+      "columns": [
+        "Pair",
+        "Base leg",
+        "Price",
+        "USD leg"
+      ],
+      "rows": [
+        "EUR/USD",
+        "GBP/USD",
+        "AUD/USD",
+        "Total"
+      ]
+    }
   },
   {
     "id": "E04",
@@ -154,7 +217,7 @@
     "title": "Order of returns and maximum drawdown",
     "objective": "Track current-equity compounding and measure drawdown against the running equity peak.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. Two accounts each start at 10,000 USD. Before every trade, the price-move risk is 10% of that account's current equity. This large fraction is chosen for visible arithmetic and is not a recommended or safe risk level.",
+      "All numbers are invented. Two accounts each start at 10,000 USD. Before every trade, the price-move risk is 10% of that account's current equity. This large fraction is chosen for visible arithmetic and is not a recommended or safe risk level.",
       "Sequence A has net R outcomes +1, +1, +1, -1, -1. Sequence B has net R outcomes -1, +1, -1, +1, +1. Equity after each trade equals prior equity multiplied by (1 + 0.10 times that trade's R outcome).",
       "All outcomes are already net, with no extra costs, deposits, withdrawals or execution variation. Include the initial equity when tracking the running peak.",
       "Build the equity path and calculate the largest peak-to-subsequent-trough percentage drawdown for Sequence A. Express the result as a percent, not a decimal fraction."
@@ -167,7 +230,8 @@
         "Sequence A equity: 10,000 → 11,000 → 12,100 → 13,310 → 11,979 → 10,781.10 USD.",
         "Peak = 13,310 USD; subsequent trough = 10,781.10 USD.",
         "Maximum drawdown = (13,310 − 10,781.10) / 13,310 × 100 = 19%."
-      ]
+      ],
+      "display": "19%"
     },
     "correctDecision": "The same multiplicative factors produce identical final equity in this model, while their order can change the running peak and maximum drawdown.",
     "explanation": [
@@ -196,7 +260,38 @@
     "assumptions": [
       "All five observations are invented, net of any already-included costs; extra cost is zero.",
       "The 10% risk fraction is an arithmetic illustration, not a recommended or safe threshold. No deposits, withdrawals or execution variation."
-    ]
+    ],
+    "page": 4,
+    "task": "What is the largest fall from a peak in sequence A, in percent?",
+    "given": [
+      "Start: 10,000 USD",
+      "Each trade risks 10% of the current account. That is for easy arithmetic, not advice",
+      "Sequence A: +1R, +1R, +1R, -1R, -1R",
+      "Sequence B: -1R, +1R, -1R, +1R, +1R",
+      "Results already include costs"
+    ],
+    "words": [
+      "r",
+      "drawdown",
+      "running-peak"
+    ],
+    "worksheetTable": {
+      "columns": [
+        "Trade",
+        "Result",
+        "Account after",
+        "Running peak",
+        "Drawdown"
+      ],
+      "rows": [
+        "Start",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
   },
   {
     "id": "E05",
@@ -204,7 +299,7 @@
     "title": "Cleaning a mixed journal export",
     "objective": "Define a valid completed-trade sample before calculating mean realised net R.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. A journal export contains five rows, in this order: A-01, completed, realised net R +1; B-02, completed, realised net R -1; B-02, copied completed row, net R -1; C-03, planned, hypothetical target R +2; D-04, completed, realised net R +2.",
+      "All numbers are invented. A journal export contains five rows, in this order: A-01, completed, realised net R +1; B-02, completed, realised net R -1; B-02, copied completed row, net R -1; C-03, planned, hypothetical target R +2; D-04, completed, realised net R +2.",
       "You have confirmed that the second B-02 row is an accidental copy of the same trade, not a partial fill or another completed trade. Each other completed record represents one unique fully closed trade.",
       "A planned target is not a realised outcome. Completed outcomes are already net, and there are no further cost adjustments.",
       "Select the records that belong in a realised-performance sample and calculate mean net R per valid completed trade. Report the mean to three decimal places and state which rows you retained."
@@ -217,7 +312,8 @@
         "Valid IDs: A-01, B-02 and D-04. Valid sample size = 3.",
         "Total realised net R = 1 − 1 + 2 = 2R.",
         "Mean net R = 2 / 3 = 0.666666…R, or 0.667R to three decimal places."
-      ]
+      ],
+      "display": "0.667R per trade"
     },
     "correctDecision": "Retain A-01, one B-02 and D-04. Exclude the confirmed accidental duplicate and the planned target; retain the legitimate losing trade.",
     "explanation": [
@@ -246,7 +342,35 @@
     "assumptions": [
       "The file is synthetic. The duplicate is explicitly known to be an accidental copy.",
       "The completed R values are realised and already net. The planned +2R is a target, not an outcome."
-    ]
+    ],
+    "page": 5,
+    "task": "Which rows count, and what is the average result per completed trade?",
+    "given": [
+      "A-01: completed, +1R",
+      "B-02: completed, -1R",
+      "B-02: an accidental copy of the row above, -1R",
+      "C-03: planned, target +2R",
+      "D-04: completed, +2R"
+    ],
+    "words": [
+      "trading-journal",
+      "realised-result",
+      "r"
+    ],
+    "worksheetTable": {
+      "columns": [
+        "Row",
+        "Keep or leave out",
+        "Reason"
+      ],
+      "rows": [
+        "A-01",
+        "B-02",
+        "B-02 (second row)",
+        "C-03",
+        "D-04"
+      ]
+    }
   },
   {
     "id": "E06",
@@ -254,10 +378,10 @@
     "title": "Free margin and stop-loss risk",
     "objective": "Convert a new position to account-currency notional, calculate its margin and include existing used margin.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. An account currently has 5,000 USD equity and 1,000 USD used margin for positions already open. It considers adding a 0.50-lot EUR/USD position.",
+      "All numbers are invented. An account currently has 5,000 USD equity and 1,000 USD used margin for positions already open. It considers adding a 0.50-lot EUR/USD position.",
       "Use 100,000 EUR per standard lot, a fixed example price of 1.10 USD per EUR and a simple 30:1 leverage model. Required margin for the new position equals its USD notional divided by 30.",
       "The account's equity stays unchanged on entry. There are no spread costs, commission, margin tiers, hedging offsets or other adjustments. A separate planned stop is 20 pips from entry, with a pip value of 10 USD per pip per standard lot.",
-      "Calculate account free margin immediately after adding the new position. Round the final USD result to two decimal places."
+      "Free margin equals equity less total used margin. Calculate it immediately after adding the new position. Round the final USD result to two decimal places."
     ],
     "decisionQuestion": "How do the new margin requirement and the planned stop-loss amount differ, and which margin amounts belong in the free-margin calculation?",
     "answer": {
@@ -268,7 +392,8 @@
         "New margin = 55,000 / 30 = 1,833.333… USD.",
         "Post-position free margin = 5,000 − 1,000 − 1,833.333… = 2,166.666… USD, or 2,166.67 USD.",
         "Separate planned price-move loss = 0.50 × 20 × 10 = 100 USD."
-      ]
+      ],
+      "display": "2,166.67 USD"
     },
     "correctDecision": "Margin is collateral based on notional value and the supplied leverage model. Planned stop-loss risk is calculated separately from volume, stop distance and pip value. Free margin subtracts both existing and new margin from current equity.",
     "explanation": [
@@ -293,7 +418,23 @@
     "assumptions": [
       "Synthetic linear FX contract and a simple 30:1 leverage model; not a statement of rules applying to a particular account.",
       "Equity is held constant at entry and additional costs, tiers and offsets are zero."
-    ]
+    ],
+    "page": 6,
+    "task": "How much free margin is left after the new trade?",
+    "given": [
+      "Equity: 5,000 USD. Margin already in use: 1,000 USD",
+      "New trade: 0.50 lots of EUR/USD at 1.10. One lot = 100,000 EUR",
+      "Leverage: 30:1",
+      "Stop: 20 pips away. One pip = 10 USD per lot",
+      "No other costs"
+    ],
+    "words": [
+      "margin",
+      "free-margin",
+      "lot",
+      "notional"
+    ],
+    "worksheetTable": null
   },
   {
     "id": "E07",
@@ -301,7 +442,7 @@
     "title": "Realised loss after an adverse fill",
     "objective": "Use a supplied actual fill distance and count the stated round-trip commission once.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. A 0.50-lot EUR/USD long has a planned stop 20 pips below entry. In the specified gap scenario, its actual closing price is 35 pips below entry.",
+      "All numbers are invented. A 0.50-lot EUR/USD long has a planned stop 20 pips below entry. In the specified gap scenario, its actual closing price is 35 pips below entry.",
       "The pip value is 10 USD per pip per standard lot. Round-trip commission is 7 USD per lot, charged once for the completed position.",
       "The supplied entry-to-closing distance already uses the transaction prices in this scenario. No separate spread, additional slippage, financing or other cost is charged.",
       "Calculate the total realised loss, including commission. Report a positive USD loss amount, rather than a signed P&L figure, and round to two decimal places."
@@ -315,7 +456,8 @@
         "Actual price-move loss = 35 × 5 = 175 USD.",
         "Round-trip commission = 0.50 × 7 = 3.50 USD.",
         "Total loss = 175 + 3.50 = 178.50 USD."
-      ]
+      ],
+      "display": "178.50 USD loss"
     },
     "correctDecision": "Use the full 35-pip actual adverse move from entry to closing and add the round-trip commission once. The planned 20-pip distance is not an extra move to add.",
     "explanation": [
@@ -344,7 +486,23 @@
     "assumptions": [
       "All prices and the adverse closing distance are invented and supplied as facts of this exercise.",
       "One round-trip commission of 7 USD per lot; no separate additional spread, slippage or financing charge."
-    ]
+    ],
+    "page": 7,
+    "task": "What is the total loss, including commission?",
+    "given": [
+      "Long 0.50 lots of EUR/USD",
+      "Planned stop: 20 pips below entry",
+      "Actual closing price: 35 pips below entry",
+      "One pip = 10 USD per lot",
+      "Commission: 7 USD per lot, opening and closing included"
+    ],
+    "words": [
+      "stop-loss",
+      "fill",
+      "slippage",
+      "commission"
+    ],
+    "worksheetTable": null
   },
   {
     "id": "E08",
@@ -352,7 +510,7 @@
     "title": "Recovery from a drawdown",
     "objective": "Calculate a recovery percentage using the capital remaining after a loss.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. An account starts with 10,000 USD and loses 25% of that starting amount. There are no deposits, withdrawals or other cash flows.",
+      "All numbers are invented. An account starts with 10,000 USD and loses 25% of that starting amount. There are no deposits, withdrawals or other cash flows.",
       "Find the percentage gain, measured from the capital remaining after that loss, which would arithmetically restore the original 10,000 USD.",
       "Ignore subsequent costs, taxes and inflation for this identity. Calculate the required recovery return to two decimal places. This task makes no claim about whether or when that return can be achieved."
     ],
@@ -364,7 +522,8 @@
         "Missing capital = 10,000 − 7,500 = 2,500 USD.",
         "Required gain = 2,500 / 7,500 × 100 = 33.333333…%.",
         "A gain of 25% from 7,500 would reach only 9,375 USD."
-      ]
+      ],
+      "display": "33.33%"
     },
     "correctDecision": "Divide the missing capital by the remaining account capital, because the recovery gain is measured from the smaller post-loss base.",
     "explanation": [
@@ -389,7 +548,18 @@
     "assumptions": [
       "Synthetic account values with no deposits, withdrawals or other cash flows.",
       "The calculation restores the starting nominal amount; it does not forecast the return attainable."
-    ]
+    ],
+    "page": 8,
+    "task": "What percentage gain on the remaining money brings the account back to 10,000 USD?",
+    "given": [
+      "Start: 10,000 USD",
+      "Loss: 25% of that amount",
+      "No deposits or withdrawals, no other costs"
+    ],
+    "words": [
+      "drawdown"
+    ],
+    "worksheetTable": null
   },
   {
     "id": "E09",
@@ -397,7 +567,7 @@
     "title": "Net R across two partial exits",
     "objective": "Weight partial-exit cash outcomes by volume and preserve the initial definition of one R.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. A EUR/USD long starts with 1.00 lot at 1.1000 and an initial stop at 1.0980, a distance of 20 pips. Pip value is 10 USD per pip per standard lot.",
+      "All numbers are invented. A EUR/USD long starts with 1.00 lot at 1.1000 and an initial stop at 1.0980, a distance of 20 pips. Pip value is 10 USD per pip per standard lot.",
       "Define 1R as the original full-position price-move risk at that initial stop, before commission. Close 0.50 lot at 1.1020, a gain of 20 pips, and the other 0.50 lot at 1.1040, a gain of 40 pips.",
       "The round-trip commission for the entire original 1.00 lot is 7 USD in total. The supplied transaction prices already define the price distances. There are no additional price costs, financing or minimum-ticket fees.",
       "Calculate the completed trade's net cash result and divide it by the original definition of 1R. Report net R to three decimal places."
@@ -407,11 +577,13 @@
       "numeric": 1.465,
       "unit": "R",
       "working": [
+        "1R = 20 pips × 1 lot × 10 USD per pip per lot = 200 USD.",
         "First partial gross P&L = 0.50 × 20 × 10 = 100 USD.",
         "Second partial gross P&L = 0.50 × 40 × 10 = 200 USD.",
         "Total net P&L = 100 + 200 − 7 = 293 USD.",
         "Net R = 293 / 200 = 1.465R."
-      ]
+      ],
+      "display": "1.465R"
     },
     "correctDecision": "Weight each exit by the volume actually closed, add the two cash results, deduct the single total commission and divide by the unchanged original price-risk amount.",
     "explanation": [
@@ -440,7 +612,35 @@
     "assumptions": [
       "Synthetic linear contract, initial risk defined before costs, with no financing or additional price cost.",
       "The 7 USD figure is the total round-trip charge for the full original volume, not a separate fee for each exit."
-    ]
+    ],
+    "page": 9,
+    "task": "What is the net result of the whole trade, in R?",
+    "given": [
+      "Long 1.00 lot of EUR/USD at 1.1000, stop at 1.0980 (20 pips)",
+      "0.50 lots closed at 1.1020, +20 pips",
+      "0.50 lots closed at 1.1040, +40 pips",
+      "One pip = 10 USD per lot. Commission: 7 USD for the whole trade",
+      "1R = the planned loss on the full position, before commission"
+    ],
+    "words": [
+      "partial-exit",
+      "r",
+      "commission"
+    ],
+    "worksheetTable": {
+      "columns": [
+        "Part of the trade",
+        "Lots",
+        "Pips",
+        "Cash result"
+      ],
+      "rows": [
+        "First exit",
+        "Second exit",
+        "Commission",
+        "Net result"
+      ]
+    }
   },
   {
     "id": "E10",
@@ -448,7 +648,7 @@
     "title": "Evaluating a frozen strategy on held-out trades",
     "objective": "Calculate a descriptive holdout mean while keeping training selection separate from untouched evaluation.",
     "prompt": [
-      "This is a wholly hypothetical teaching exercise. Researchers try 100 strategy variations on one training set and select the variation with a training mean of +0.40R per trade.",
+      "All numbers are invented. Researchers try 100 strategy variations on one training set and select the variation with a training mean of +0.40R per trade.",
       "They freeze that version's rules before observing five held-out trade outcomes: +1R, -1R, -1R, +0.5R, -1R. All five outcomes are already net, and all must be retained.",
       "There are no additional cost deductions.",
       "Calculate the observed mean net R per held-out trade, including its sign. Separately explain what a five-trade evaluation can and cannot establish, and what happens to its holdout status if the rules are tuned using these outcomes."
@@ -461,7 +661,8 @@
         "Holdout total = 1 − 1 − 1 + 0.5 − 1 = −1.5R.",
         "Observed holdout mean = −1.5 / 5 = −0.30R per trade.",
         "The selected +0.40R training mean is a separate statistic from a different dataset."
-      ]
+      ],
+      "display": "-0.30R per trade"
     },
     "correctDecision": "Report the held-out observations separately for the version frozen beforehand, with the small sample and training selection process visible. Once these outcomes guide retuning, they are no longer untouched evaluation data for the changed version.",
     "explanation": [
@@ -490,6 +691,20 @@
     "assumptions": [
       "All training and holdout numbers are invented; no real strategy track record is claimed.",
       "The five holdout outcomes are already net and all are retained. Their mean is descriptive, not a forecast or proof of an edge."
-    ]
+    ],
+    "page": 10,
+    "task": "What is the average result of the five unseen trades, and what does it prove?",
+    "given": [
+      "100 variations tried on one training set. The best averaged +0.40R per trade",
+      "Its rules were then frozen",
+      "Five unseen trades: +1R, -1R, -1R, +0.5R, -1R",
+      "Results already include costs"
+    ],
+    "words": [
+      "training-data",
+      "holdout-data",
+      "r"
+    ],
+    "worksheetTable": null
   }
 ]

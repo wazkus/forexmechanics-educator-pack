@@ -1,291 +1,382 @@
 {
   "title": "ForexMechanics Educator Pack",
-  "version": "1.0.0",
-  "date": "2026-10-27",
+  "version": "1.0.1",
+  "date": "2026-12-23",
+  "previous": "https://forexmechanics.com/educators/releases/1.0.0/",
   "creator": "ForexMechanics",
   "source": "https://forexmechanics.com/educators/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "license_scope": "Original diagrams, exercise text, worked answers, lesson plans and printable handouts in this pack; excludes the rest of the site, application code, third-party materials and trademark rights.",
+  "license_scope": "Original diagrams, exercise text, worked answers, lesson plans, slides and printable handouts in this pack. The rest of the site, its application code, third-party materials and trademark rights are excluded.",
   "counts": {
     "diagrams": 20,
     "exercises": 10,
     "lessons": 5,
     "lesson_minutes_each": 40,
-    "pdfs": 2,
-    "widgets": 3
+    "pdfs": 17,
+    "embed_codes": 9
   },
-  "numerical_provenance": "All numerical inputs are synthetic teaching assumptions.",
-  "integrity_note": "Hashes cover listed components; the JSON/HTML manifest formats and ZIP do not hash themselves.",
+  "numbers": "All numerical inputs are invented teaching assumptions.",
+  "integrity_note": "Hashes cover the listed files. The manifest and the ZIP do not hash themselves.",
   "files": [
     {
+      "file": "CHANGES.txt",
+      "bytes": 1280,
+      "sha256": "17585130ade49d26380aa312355d179f05fc6ced5da2e5ea70649b660e6b10b0"
+    },
+    {
+      "file": "LICENSE.txt",
+      "bytes": 1834,
+      "sha256": "0ba7622015782b86a2d94f57ae9f6253fbd66a6097291f2f332590f8d5badfd7"
+    },
+    {
       "file": "data/diagrams.json",
-      "bytes": 14072,
-      "sha256": "ea9a4c73567883006e380e652ebc17267fe14a57e2d500b426530a0ac20f10b4"
+      "bytes": 17223,
+      "sha256": "cd014c13aea1884a2cee447b55e263d3e8809783133fb3f8131968ba70fb0452"
     },
     {
       "file": "data/exercises.json",
-      "bytes": 30974,
-      "sha256": "6afa4c0d737656a161ed43d89b4eece039bc00e548e86393d93a608928716576"
+      "bytes": 36457,
+      "sha256": "f1c29c57c8b2e9dcf318fd5623794b149f60b90e9bd2e4efa2df2b5b733c5dd2"
     },
     {
       "file": "data/lessons.json",
-      "bytes": 22563,
-      "sha256": "98492f4fbcb293067d738a5f0f9aa191e84ac65878e7ffd1f498a0b1a0d11065"
+      "bytes": 24103,
+      "sha256": "062f69d18f9e9745b6f106cf0702c559a88c20f4536a9c9c251dca8f60fc2ecd"
+    },
+    {
+      "file": "data/widgets.json",
+      "bytes": 1297,
+      "sha256": "00d11bf52b4ad0830fd69549e41789efaa8e33f8c526fc44a90c84c350c4d025"
+    },
+    {
+      "file": "data/words.json",
+      "bytes": 4504,
+      "sha256": "34ba0c587c7b70166c4d68b4bfeb117b0e1774c35ec8f9a87b5bf0dd73e928b5"
+    },
+    {
+      "file": "diagrams.html",
+      "bytes": 19182,
+      "sha256": "28efc68b69afbc8254813c10b8d4cbaf7ae5901492df236ab8dd469afa13e3e5"
     },
     {
       "file": "diagrams/D01-pip-anatomy.png",
-      "bytes": 161844,
-      "sha256": "6cdfd13c40d8ef344d592c457dc9efe089f3f3f9850c5c1a257339a210ef4ff8"
+      "bytes": 160312,
+      "sha256": "9c18574fe0d88d0deb77063eb5321a1114f75b59bb20eac1efb65012a4655e30"
     },
     {
       "file": "diagrams/D01-pip-anatomy.svg",
-      "bytes": 4462,
-      "sha256": "667c6e8f2f1885b2902c1d00f9983d98b4b835f6b7364042fdbabadc79a67958"
+      "bytes": 4424,
+      "sha256": "dc791a598e027ae89443436e64c36936006154cd05f5a48360f8f6c1fcb28894"
     },
     {
       "file": "diagrams/D02-jpy-pip-conversion.png",
-      "bytes": 163232,
-      "sha256": "14b18c6d42221c67507e4fece4757a978e1c2a218af70bc57b0ea9a3e6658d54"
+      "bytes": 158990,
+      "sha256": "85e166615d56a628d2a350bea7b2661350a8ba3d41f259721625ebf260b64e76"
     },
     {
       "file": "diagrams/D02-jpy-pip-conversion.svg",
-      "bytes": 4027,
-      "sha256": "cf3846477d3098ac5a32614018f39f54fdfa0ac414d58f7d03804a1964fefb7f"
+      "bytes": 3995,
+      "sha256": "301f6745b02ddaea81f65119b17c2dbe30cd698bf92f146ec25706553014d4a1"
     },
     {
       "file": "diagrams/D03-risk-budget-position.png",
-      "bytes": 187443,
-      "sha256": "4d0bc05b60016d2a16055310998dfa413463b26e092a650c3c08e52bbcd7b5d1"
+      "bytes": 186999,
+      "sha256": "3171d90be2c6ff121074e0d531876469026c7c9d3c3241ec86cf8a9ca326e8aa"
     },
     {
       "file": "diagrams/D03-risk-budget-position.svg",
-      "bytes": 3646,
-      "sha256": "650a55f6081f8c4712a75e9723b486e012c3faeafed12899fecdf0e06b31bc12"
+      "bytes": 3625,
+      "sha256": "fcdabd293a393b84ed3b1454aa5c83d93b770e91803cfbec9b3514c795f19f36"
     },
     {
       "file": "diagrams/D04-lot-step-rounding.png",
-      "bytes": 152576,
-      "sha256": "85419654c769bedda00efa435c0f798514e77ffea07678d0faeabbc67dc5e220"
+      "bytes": 150744,
+      "sha256": "0d61957dc1de59b5b51523ef1ac57fb6682e59aaea71fa818574bce0a5cdd0cd"
     },
     {
       "file": "diagrams/D04-lot-step-rounding.svg",
-      "bytes": 5190,
-      "sha256": "d6ccf5bddf1f1adb67ed634124a6c6bcf388621e33019e6ec39e1645223fb993"
+      "bytes": 5145,
+      "sha256": "95c1f807e85042665a44336c10fec10226c8221d2c3ee7bc681537c1230fe58a"
     },
     {
       "file": "diagrams/D05-gross-net-expectancy.png",
-      "bytes": 156018,
-      "sha256": "df35e3e6e434c96a980d0e10e3c21a5296e011e5a0752da2ce4da0ed6363b0d0"
+      "bytes": 157168,
+      "sha256": "61eb26b496c30ab397e67a30ca6a64dc98a42cd85e0b80a1b58482c06ac674ff"
     },
     {
       "file": "diagrams/D05-gross-net-expectancy.svg",
-      "bytes": 4542,
-      "sha256": "22f2448bc1f10a0cfe5604cd7c0cc60f9ad28532c8dfadd725f81241c807d319"
+      "bytes": 4505,
+      "sha256": "f045b8dc4e78a29d2a3255d5b784a0cb84f5586e3404c74090a9d3bb75499a82"
     },
     {
       "file": "diagrams/D06-break-even-winrate.png",
-      "bytes": 152242,
-      "sha256": "d6b36b4324d4823af79f28e1c9f2bc92888763eb083e76b8ca5848a129d7ca45"
+      "bytes": 159218,
+      "sha256": "28513708cc1728f71fddf06cea327be70eb20c69918833d4f6741a4af03ed5e5"
     },
     {
       "file": "diagrams/D06-break-even-winrate.svg",
-      "bytes": 5157,
-      "sha256": "9b51993292c4dc9635e0e4ad623ffe560bc3d98b4017c33074e5e802d724c984"
+      "bytes": 5110,
+      "sha256": "ded2bb603d28342f6057ee4e643285905b77db13c90271a990207a6322ca9e2d"
     },
     {
       "file": "diagrams/D07-common-usd-legs.png",
       "bytes": 192522,
-      "sha256": "57835058ada122f2edc785a3929f7313a3d6fc39341d3d6a3dc38b4b178bac07"
+      "sha256": "7d985709a0314035e98b3358c0ac90a09a9f314c58a04c815d8e67a1df74adaa"
     },
     {
       "file": "diagrams/D07-common-usd-legs.svg",
-      "bytes": 4557,
-      "sha256": "c45b1711b1179707cd88d056100e2f0ee7fad5efc62910d93738ee6fe3b0e1b3"
+      "bytes": 4521,
+      "sha256": "59016a71e2013414539ba5ad1ab035db01e2e3d8c5b6e6848f0e37cb081414e3"
     },
     {
       "file": "diagrams/D08-exposure-stop-budget.png",
-      "bytes": 223157,
-      "sha256": "2d60524816c4604d013c987fb2951d6c3fa72ca6a56cf1aae7e8f0a95949ac34"
+      "bytes": 215686,
+      "sha256": "6e04378196715dd2b29261816715aef0fd0cb2dd8f1015d5aa4fb0a33e85dd37"
     },
     {
       "file": "diagrams/D08-exposure-stop-budget.svg",
-      "bytes": 4989,
-      "sha256": "16e62969d703f286781ad6990e7383cc6f0afb4192b6c627ee1941a82ec384ae"
+      "bytes": 4949,
+      "sha256": "75fc465aba46189d4b0666e24252db9529f9ecba45d7ea79e39981c80346fbde"
     },
     {
       "file": "diagrams/D09-equity-sequences.png",
-      "bytes": 183556,
-      "sha256": "5d601175c3e8db30a94fd9acb4e1ee0537417745749be41703a6486b00d2299b"
+      "bytes": 166992,
+      "sha256": "27e01d9a1e6f2f566bed37819019bb4ff669e3f3bed72ad69e8ee3a0e64063e7"
     },
     {
       "file": "diagrams/D09-equity-sequences.svg",
-      "bytes": 5721,
-      "sha256": "3bad017ae027a5f105af035b1ebe05417650aa511d4afcf972fadd7053260cee"
+      "bytes": 5673,
+      "sha256": "d788ebc89b87b4a4c0b3cba3f064b17b141dbc95d0ec76a95d3327233d80d05c"
     },
     {
       "file": "diagrams/D10-peak-drawdown.png",
-      "bytes": 181677,
-      "sha256": "ba0be383e36d5a1223bac57976658a6c3fb155d3c845b183f6a61d1f3233eb86"
+      "bytes": 172820,
+      "sha256": "9068b8a8de2e37295c987d2c10707b20d4a035c0c7b239b18fddb64a15f6dd07"
     },
     {
       "file": "diagrams/D10-peak-drawdown.svg",
-      "bytes": 4537,
-      "sha256": "bbf215dc47c610b3fe427ed54a26ab121054875854894c9dbb841ad950e48114"
+      "bytes": 4501,
+      "sha256": "b950304edcad1666473113e111421be345b1005fa58c45d17c460561d81df034"
     },
     {
       "file": "diagrams/D11-journal-record-cleaning.png",
-      "bytes": 185163,
-      "sha256": "9754d3d90c4bfb143c413c9ea86cefc053a3e8e97f91c248d006b91eed4ef55d"
+      "bytes": 182549,
+      "sha256": "cf055d7f01a4699eabe858d1cc2b1bbbffdb26e1b405605d9a7b8c183b12c07c"
     },
     {
       "file": "diagrams/D11-journal-record-cleaning.svg",
-      "bytes": 5695,
-      "sha256": "ff84e57f79ff6c03775f41c812da2e6c89fb1039531693e3bb9aee00f5b33658"
+      "bytes": 5647,
+      "sha256": "d7dab21a4f54ce2ddbf33a2a1f1ba1a58686ca3480c18b4339dacaca0f9effdd"
     },
     {
       "file": "diagrams/D12-planned-completed-states.png",
-      "bytes": 179150,
-      "sha256": "8091db13d74130f1a240f5b044079a279e19001a9be64ba508bf48bdfc8ccb0e"
+      "bytes": 177018,
+      "sha256": "2eef681cb8ddd59930259543616f7b3ed8df7eaf4d2e283a4871a14544376231"
     },
     {
       "file": "diagrams/D12-planned-completed-states.svg",
-      "bytes": 5042,
-      "sha256": "ac65cd618b7368e4741b417f44f7358d8f14daae92c5cdeae949242e46a905f9"
+      "bytes": 5001,
+      "sha256": "2ce737dd4d01a4775d93a08050ef2fa4f8e090da2642ea7793a10ae0fe4feaaa"
     },
     {
       "file": "diagrams/D13-margin-arithmetic.png",
-      "bytes": 166438,
-      "sha256": "9bbdf924f36ea1972784c146c48e2669c1a47f88151bc9ee1dd4d1206aed16b6"
+      "bytes": 157772,
+      "sha256": "3b78eb83a17372bbef8e5d14f61dc0aa48ef4499e7db9dd34de944c678cad20e"
     },
     {
       "file": "diagrams/D13-margin-arithmetic.svg",
-      "bytes": 4201,
-      "sha256": "b8d76c049792067b94904f470e4d7c86da922f92c4fa052184ee73c57aa38189"
+      "bytes": 4168,
+      "sha256": "6f0e01f5b3e7b507d0726f682b8977df179dccc1f4c6e73268dd62bb3c0636f8"
     },
     {
       "file": "diagrams/D14-margin-loss-budget.png",
-      "bytes": 212768,
-      "sha256": "a7fc4e4026bb2b60dcd40042ed2e58440866855c2b882fa09a10a610d9f9583c"
+      "bytes": 216046,
+      "sha256": "698186c92f66b49cbea5d1fc33036d30afc663bebcd88787f4b82295e8180812"
     },
     {
       "file": "diagrams/D14-margin-loss-budget.svg",
-      "bytes": 4034,
-      "sha256": "2e3b3ae0a3a770aaf370ffe49cb6d4e6898206bcb566597c4fb8365bd2a5867e"
+      "bytes": 4004,
+      "sha256": "fea85b71a5857ae16ddadace16dbaf85eefd336c55ffe30a1283063cf5595e93"
     },
     {
       "file": "diagrams/D15-adverse-fill.png",
-      "bytes": 165951,
-      "sha256": "9447457ea1a39d61e12d4aeb15dd76f0d27ec879e77209c6897d902aa22d67d8"
+      "bytes": 176540,
+      "sha256": "6ea3e463d716dba68452213c561e3f9516848432f04e1a18d3816f6300cfea73"
     },
     {
       "file": "diagrams/D15-adverse-fill.svg",
-      "bytes": 4317,
-      "sha256": "32c431be539cfdcccddc8d70ce7e081b821c0bb75191863b285b1fa65379ff11"
+      "bytes": 4279,
+      "sha256": "67dd7e7b35f1834a0083e6d880b4c8bfe3cd74ee095b89ce1d78044cce0d5201"
     },
     {
       "file": "diagrams/D16-drawdown-recovery.png",
-      "bytes": 171786,
-      "sha256": "74672fd07733a8c6d4286b80d6451fceca2e88c7e9843ad29a578b5f3bbfde91"
+      "bytes": 178518,
+      "sha256": "122e9bd60d315622d62867701a0c4ed7087bd1e13acb2a365aaaee7fdaaafe3e"
     },
     {
       "file": "diagrams/D16-drawdown-recovery.svg",
-      "bytes": 3802,
-      "sha256": "39db12ec24d08c64e1aa66190f54601685475a2c76b592747f53f54302d14b2d"
+      "bytes": 3814,
+      "sha256": "1ac00f574a7ab8e3e13c7430b3c8c1ffd5229663f0381cfdeb927c62985b2baf"
     },
     {
       "file": "diagrams/D17-weighted-partial-exit.png",
-      "bytes": 177715,
-      "sha256": "336c2f8fbfecc10947013c07f95d62a045dd630fe0eb6a7f531fe8a352629036"
+      "bytes": 178085,
+      "sha256": "a0a65a9c58cbf2e1d39b1f8ca7e823b4caaf923f4976857a68d690d25a37e615"
     },
     {
       "file": "diagrams/D17-weighted-partial-exit.svg",
-      "bytes": 3952,
-      "sha256": "4fc6f493d29b1770e1f580fef9c8c52acce887381c570d9fd0b011c210bd9be7"
+      "bytes": 3923,
+      "sha256": "b0b379486ba1ea98b016f1893e2e17c209562fd0193d31bcacfaca7b1a7a0c9f"
     },
     {
       "file": "diagrams/D18-net-r-multiple.png",
-      "bytes": 155114,
-      "sha256": "33931579f74bde0443de85105ca823bcd2cb08b90fcca3cdc07f3728ed87b2e8"
+      "bytes": 165261,
+      "sha256": "20ea4bd0525ed9165a0f31be1fd5cf0fc3c5c38738144c58587d7af0a06e96ba"
     },
     {
       "file": "diagrams/D18-net-r-multiple.svg",
-      "bytes": 3303,
-      "sha256": "85e1459f0309180d2b0080c491bd90b4f9ae4d0877d868ec3127bea26e48de20"
+      "bytes": 3357,
+      "sha256": "6f9904ec1abc93f18c9721ffa185efa37c081be51aad01a84a0aaaa373de3a46"
     },
     {
       "file": "diagrams/D19-training-heldout.png",
-      "bytes": 175089,
-      "sha256": "aa3b3eecb501cd30825fa8acfc1c11ad4a615fc5c0d90a8beebbd639bf80c14c"
+      "bytes": 165449,
+      "sha256": "fb5fe6da1537940b8be05f0ce4e43653abb27dcf6a37b76285a11861fa86c9fd"
     },
     {
       "file": "diagrams/D19-training-heldout.svg",
-      "bytes": 13483,
-      "sha256": "ec25b0ac123f33403d65d09cf666d4b4904a845f9e21a47281c59d17ccaf895b"
+      "bytes": 13348,
+      "sha256": "2de117999eb003d5c013f6770b2e954c6035a155507803c5247f24691f7f2c24"
     },
     {
       "file": "diagrams/D20-learning-cycle.png",
-      "bytes": 198186,
-      "sha256": "606350a6d92c51af8ac3c18d814babf275bcab7cf8a78631da9eb7f247fc0578"
+      "bytes": 193216,
+      "sha256": "d06f5ab5807e9f492b38b1c91b0faba4d00d4456dea64b3f7f6356d0536ee878"
     },
     {
       "file": "diagrams/D20-learning-cycle.svg",
-      "bytes": 5353,
-      "sha256": "e6970b38cf16f3551d15b8fd7dbd9569facc25a93bc03992b1e97540c63dadf5"
+      "bytes": 5311,
+      "sha256": "ae90353c4e8d35ab2a827dd78e3424f23ce7749f18b903219681796080a5d993"
     },
     {
-      "file": "diagrams.html",
-      "bytes": 20234,
-      "sha256": "3f9c5a95c3e74b996e6a2351d6fe4a1e816b8bb4bcdf98214dfce724e663cbdb"
+      "file": "forexmechanics-student-workbook-v1.0.1.pdf",
+      "bytes": 103934,
+      "sha256": "074697ceeacfee578c6c851528da504e3264210af2d2c5243991a8d109d54a7d"
     },
     {
-      "file": "forexmechanics-student-workbook-v1.0.0.pdf",
-      "bytes": 93321,
-      "sha256": "ade804cab6d88768d211e909c79ac1ffd53d265f3476721f69d913d236f6062e"
-    },
-    {
-      "file": "forexmechanics-teachers-guide-v1.0.0.pdf",
-      "bytes": 110181,
-      "sha256": "9f88918b19ae9c2551fde0ee2ee19a738d70d12f9b5013cdb1615a7a3a48644f"
+      "file": "forexmechanics-teachers-guide-v1.0.1.pdf",
+      "bytes": 214050,
+      "sha256": "0950535f5dfd65afff196e5bb190f0ac7b887862cddc1f66f6714f32ea18b56a"
     },
     {
       "file": "index.html",
-      "bytes": 4202,
-      "sha256": "4db0ad050eae8f6a0fd971dfad2fdbb0a4a44243f742edf6f112e87573379794"
+      "bytes": 5734,
+      "sha256": "d0204c8e77d08be744bc0bc3c903637edb02b1ab06d7e9810152fc66d49c37c0"
     },
     {
       "file": "lesson-plans.html",
-      "bytes": 22174,
-      "sha256": "8cf4a1e62e13762e5c3a59e10f2d64006d1ae2c4c5a04834b1c4d7070c5b43af"
+      "bytes": 33036,
+      "sha256": "659fc866b3933bd26af7dda4f1e257367a340761b37aa66a36a1c0d1eb4a940a"
     },
     {
-      "file": "LICENSE.txt",
-      "bytes": 1454,
-      "sha256": "011ab86eec060e66971c57a0326d2425c679737c04f17bd5f1db2ed69854bfa1"
+      "file": "lessons/forexmechanics-L01-lesson-plan-v1.0.1.pdf",
+      "bytes": 56252,
+      "sha256": "dc431c0faa50c686c91c5ef5e440309ae01311c028febb6c6fd3c3f10ad77216"
+    },
+    {
+      "file": "lessons/forexmechanics-L01-slides-v1.0.1.pdf",
+      "bytes": 111381,
+      "sha256": "d6983bded48584ac7e8cdbb5a2fa87aaac3d92c23f558a1b30b4c58d3d42cc82"
+    },
+    {
+      "file": "lessons/forexmechanics-L01-student-sheets-v1.0.1.pdf",
+      "bytes": 33444,
+      "sha256": "ec99e60b42660bf7450518f1eab176340234056687822038bbce106969cc7680"
+    },
+    {
+      "file": "lessons/forexmechanics-L02-lesson-plan-v1.0.1.pdf",
+      "bytes": 55402,
+      "sha256": "bb4ab4c1e08ecedc5493c2fa1382f452acb38504694dad398000c66818b226c6"
+    },
+    {
+      "file": "lessons/forexmechanics-L02-slides-v1.0.1.pdf",
+      "bytes": 95308,
+      "sha256": "550cd098b226955aea1beba267150366451ec2ee2040cf1b246e7123fe71067b"
+    },
+    {
+      "file": "lessons/forexmechanics-L02-student-sheets-v1.0.1.pdf",
+      "bytes": 32882,
+      "sha256": "8b3f20da7ab7b00be55133185e29d768fc4bd99e6915b5054c29c11551842da9"
+    },
+    {
+      "file": "lessons/forexmechanics-L03-lesson-plan-v1.0.1.pdf",
+      "bytes": 56215,
+      "sha256": "6bbb7a697b309151695f5b5d697cc5ee4f9e270f259280dad91a5f04724391ca"
+    },
+    {
+      "file": "lessons/forexmechanics-L03-slides-v1.0.1.pdf",
+      "bytes": 99774,
+      "sha256": "98c843aefbf8d3fb9140f3e6638bc7e5a850808199c471fafb5289d9c03f2aac"
+    },
+    {
+      "file": "lessons/forexmechanics-L03-student-sheets-v1.0.1.pdf",
+      "bytes": 36026,
+      "sha256": "9a8621cac80c62b5ce0643ab9ee1ea6b5dde2cc49b5be9b5055670107f6bbbed"
+    },
+    {
+      "file": "lessons/forexmechanics-L04-lesson-plan-v1.0.1.pdf",
+      "bytes": 62734,
+      "sha256": "74cfad6883b6770197211c8e1d4ca735cd18d98504fe0b7993fd58a091e66c2d"
+    },
+    {
+      "file": "lessons/forexmechanics-L04-slides-v1.0.1.pdf",
+      "bytes": 98572,
+      "sha256": "a060eee81c2f9833c6b987f1f2a2f7147751272c8c1941e5dfb0c0cfa91f407c"
+    },
+    {
+      "file": "lessons/forexmechanics-L04-student-sheets-v1.0.1.pdf",
+      "bytes": 33811,
+      "sha256": "fecc986ee8400159a0ef856a55a144099d63bfcad9030dae0fd929608e91e753"
+    },
+    {
+      "file": "lessons/forexmechanics-L05-lesson-plan-v1.0.1.pdf",
+      "bytes": 55735,
+      "sha256": "efe8ca351e3df73aa57ccc847940b08df686cb869e9814a0396bd635d3c7227a"
+    },
+    {
+      "file": "lessons/forexmechanics-L05-slides-v1.0.1.pdf",
+      "bytes": 106265,
+      "sha256": "2180f73f36bacdc466e52b945ecd8d22c200d5479ee3327ae65f77b3cb97bc9f"
+    },
+    {
+      "file": "lessons/forexmechanics-L05-student-sheets-v1.0.1.pdf",
+      "bytes": 33768,
+      "sha256": "5c6433e888de4a6e4f806ba4a26eeb6d0745bb65be5357383586046817810aa1"
     },
     {
       "file": "pack.css",
-      "bytes": 1723,
-      "sha256": "fa597a0f824241631d86829bd43b475060c82affe4f6cf5c92ce9333f6a3e887"
+      "bytes": 5855,
+      "sha256": "e4b568d9854038508e82f4ad3d3014e9bd483b2c869c3c8e5d03e239f3255417"
     },
     {
       "file": "source-credits.csv",
-      "bytes": 7170,
-      "sha256": "16165060e49aa8623afa684e597d8b142f4c81a255e70d0e3f72361d441b43b7"
+      "bytes": 12437,
+      "sha256": "98bed74f3f06d5a55f4250d5ce6787826d36bf06ae8d79b82e93b14a8d52c3b0"
     },
     {
       "file": "student-workbook.html",
-      "bytes": 17791,
-      "sha256": "e46fe4b9a36a7165ff6e0843ab0bf9439e24da0a3e4d1cf5c95a6a44ca4dd9cf"
+      "bytes": 26376,
+      "sha256": "aecb1f965de237770633799b73dd284b14ddde52dc9e45d11138afdd20319342"
     },
     {
       "file": "teachers-guide.html",
-      "bytes": 23132,
-      "sha256": "3061ce02cdc6dfaba0713cf2bad2ccfc0f39d35b44440b00b51aa6ce6dc69c95"
+      "bytes": 26334,
+      "sha256": "dd27fde880cb3dc718eda89ac27dc098fb2781948ccb32ed5cffea5ec7505f3f"
     },
     {
       "file": "widgets.html",
-      "bytes": 2929,
-      "sha256": "035a8b3f59818fbe3a1ac34d266af5b92c01c0d7de3d3beb8218311f19b9736e"
+      "bytes": 10299,
+      "sha256": "07918c0b966cde720e800bae8dbfdc2542fac2027a49726df1c3334e6bca6ee0"
     }
   ]
 }

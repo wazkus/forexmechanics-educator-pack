@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "position-size-calculator",
+    "name": "Position size calculator",
+    "height": 1080,
+    "use": "Use it with E01."
+  },
+  {
+    "slug": "pip-calculator",
+    "name": "Pip value calculator",
+    "height": 880,
+    "use": "Use it with E01 and E06."
+  },
+  {
+    "slug": "margin-calculator",
+    "name": "Margin calculator",
+    "height": 960,
+    "use": "Use it with E06."
+  },
+  {
+    "slug": "trading-costs",
+    "name": "Trading cost calculator",
+    "height": 800,
+    "use": "Use it with E02."
+  },
+  {
+    "slug": "expectancy-calculator",
+    "name": "Expectancy calculator",
+    "height": 640,
+    "use": "Use it with E02."
+  },
+  {
+    "slug": "drawdown-calculator",
+    "name": "Drawdown recovery calculator",
+    "height": 440,
+    "use": "Use it with E08."
+  },
+  {
+    "slug": "monte-carlo-simulator",
+    "name": "Monte Carlo risk-of-ruin simulator",
+    "height": 740,
+    "use": "Extends E04: many random runs of wins and losses."
+  },
+  {
+    "slug": "prop-challenge-calculator",
+    "name": "Prop firm challenge calculator",
+    "height": 940,
+    "use": "Extends L04: loss limits set by a rule."
+  },
+  {
+    "slug": "forex-market-hours",
+    "name": "Forex market hours clock",
+    "height": 780,
+    "use": "Shows which trading sessions are open now."
+  }
+]

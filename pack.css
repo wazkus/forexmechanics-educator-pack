@@ -1,1 +1,71 @@
-*{box-sizing:border-box}body{font:17px/1.65 Arial,sans-serif;color:#183447;max-width:960px;margin:0 auto;padding:32px 26px;background:white}h1,h2,h3{line-height:1.2;color:#103648}h1{font-size:36px}h2{font-size:27px}h3{font-size:20px}a{color:#075f73}nav{display:flex;flex-wrap:wrap;gap:15px;font-size:14px;border-bottom:1px solid #aac3ce;padding:15px 0}header p,footer{font-size:13px;color:#425d6c}.label{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#09666a;font-weight:bold}.page{padding:25px 0;border-bottom:2px solid #abc2ca;break-after:page}.notice{padding:16px;background:#eff7f7;border-left:4px solid #0e6668}.answer-space{border:1px solid #9eb3c0;padding:12px;margin:16px 0;min-height:110px}.answer-space.lines{min-height:160px;background:repeating-linear-gradient(white 0,white 29px,#c9d5dc 30px)}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px}.diagram{border:1px solid #ccd8df;padding:12px;break-inside:avoid}.diagram img{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5f7;padding:16px;font-size:13px}li{margin-bottom:7px}.source{font-size:12px;overflow-wrap:anywhere}@media(max-width:620px){.gallery{grid-template-columns:1fr}body{padding:20px}}@media print{body{font-size:10.5pt;max-width:none;padding:0}nav,.screen-only{display:none}.page{border:0;margin:0;padding:0;break-after:page}.page:last-child{break-after:auto}a{color:inherit}h1{font-size:23pt}h2{font-size:19pt}h3{font-size:12pt}header,footer{font-size:8pt}.answer-space{min-height:22mm}.answer-space.lines{min-height:42mm}.gallery{display:block}.diagram{break-inside:avoid;width:100%;margin-bottom:10mm}.diagram img{max-height:100mm;object-fit:contain}@page{size:A4;margin:17mm}}
+/* ForexMechanics Educator Pack: screen and print styles for the HTML files. */
+:root{--ink:#0f2138;--slate:#45566b;--blue:#1546b8;--mist:#eef3fa;--line:#c3cfde;--rule:#9fb0c5;--brick:#b4371f}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
+.top,main,.foot{max-width:900px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.25;letter-spacing:-.015em;margin:0 0 .5em}
+h1{font-size:2rem;margin-top:1.4rem}h2{font-size:1.5rem}h3{font-size:1.02rem;letter-spacing:0;margin-top:1.15em}
+p,ul,ol,dl{margin:0 0 .8em}ul,ol{padding-left:1.3em}li+li{margin-top:.25em}
+a{color:var(--blue);text-underline-offset:.18em}a:focus-visible{outline:3px solid #1a56db;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem;padding:1rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+nav a[aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+code,pre{font-family:Consolas,Menlo,monospace;font-size:.85rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--mist);padding:1rem;border-radius:8px}
+.credit{font-size:.88rem;color:var(--slate);overflow-wrap:anywhere}
+main>section:not(.sheet){margin:2rem 0}
+.foot{margin-top:3rem;padding-block:1.2rem 2.5rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--slate)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.55em .8em .55em 0;border-bottom:1px solid var(--line)}
+thead th{border-bottom:2px solid var(--ink);font-size:.85rem;color:var(--slate)}
+.key tbody th{font-weight:600}.key th span{font-weight:400;color:var(--slate)}
+.gallery figure{margin:0 0 2.5rem;scroll-margin-top:16px}.gallery img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}.gallery h2{font-size:1.15rem;margin-top:.7rem}
+
+@media(min-width:641px){.files{white-space:nowrap}}
+
+/* One sheet = one printed page */
+.sheet{padding:1.8rem 0 2rem;border-top:3px solid var(--ink);margin-top:2rem;scroll-margin-top:0}
+.sheet-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem;font-size:.82rem;font-weight:600;color:var(--slate);margin-bottom:1.1rem}
+.sheet-head span:last-child{color:var(--blue)}
+.sheet-foot{font-size:.78rem;color:var(--slate);margin:1.4rem 0 0}
+.name{display:flex;gap:2rem;color:var(--slate);font-size:.9rem}.name span{flex:1;border-bottom:1px solid var(--rule);padding-bottom:.15rem}.name span:first-child{flex:2}
+.question{font-weight:700}
+.words{display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1.6rem;font-size:.9rem;line-height:1.45}
+.words dt{font-weight:700;display:inline}.words dt::after{content:": "}.words dd{display:inline;margin:0}
+.box{border:1px solid var(--rule);border-radius:8px;padding:.7rem .9rem;margin-top:.8rem}
+.box h3{margin:0 0 .3rem;font-size:.9rem;color:var(--slate)}
+.box .lines{height:5.4rem;overflow:hidden}.box .lines i{display:block;height:1.8rem;border-bottom:1px solid var(--line)}.box--big .lines{height:9rem}
+.box table{font-size:.88rem}.box :is(th,td){height:2rem;padding:.3rem .6rem;border:1px solid var(--rule)}.box thead th{height:auto;border:1px solid var(--rule);background:var(--mist)}.box--table .lines{display:none}.box--E05 th:last-child{width:50%}.box--E05 tbody th{white-space:nowrap}
+.answer{font-size:1.15rem;background:var(--mist);border-radius:8px;padding:.7rem 1rem}
+.summary{font-size:1.08rem;color:var(--slate)}
+.facts{display:grid;grid-template-columns:auto auto auto;gap:.5rem 2rem;border-block:1px solid var(--line);padding:.7rem 0}
+.facts dt{font-size:.82rem;color:var(--slate)}.facts dd{margin:0;font-weight:600}.facts div:last-child{grid-column:1/-1}
+.warn{border-left:4px solid var(--brick);padding-left:.8rem}
+.steps .min{white-space:nowrap;font-weight:700;width:5rem}.expect{margin:.35em 0 0;color:#33455c}
+.check{border-top:1px solid var(--line);padding-top:.7rem}.check p{margin-bottom:.4em}
+@media(max-width:640px){.words{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}h1{font-size:1.6rem}.top,main,.foot{padding-inline:18px}}
+
+@page{size:A4;margin:0}
+@media print{
+  body{font-size:10.4pt;line-height:1.45}
+  .top,.foot{padding:12mm 16mm 0;max-width:none}main{max-width:none;padding:0}
+  main:not(:has(.sheet)){padding:6mm 16mm}
+  nav,body:has(.sheet)>:is(.top,.foot){display:none}
+  a{color:inherit;text-decoration:none}.links a{color:var(--blue);text-decoration:underline}
+  .gallery figure,.check,tr{break-inside:avoid}
+  .sheet{display:flex;flex-direction:column;width:210mm;height:297mm;margin:0;padding:12mm 16mm 10mm;border:0;break-after:page;break-inside:avoid;overflow:hidden}
+  .sheet:last-child{break-after:auto}
+  .sheet-head{font-size:8.6pt;border-bottom:1px solid var(--rule);padding-bottom:2.4mm;margin-bottom:5mm}
+  .sheet-foot{margin-top:auto;padding-top:3mm;font-size:7.6pt}
+  .sheet h2{font-size:18pt;margin-bottom:3mm}.sheet h2.more{font-size:13pt}
+  .sheet h3{font-size:10.8pt;margin:3.4mm 0 1.2mm}.sheet p,.sheet ul,.sheet ol,.sheet dl{margin-bottom:2mm}
+  .words{font-size:9.4pt;gap:1mm 7mm}
+  .student .name{margin-bottom:4mm}
+  .boxes{flex:1;display:flex;flex-direction:column;gap:3mm;margin-top:1mm;min-height:0}
+  .box{flex:1;min-height:0;display:flex;flex-direction:column;margin:0;padding:2.4mm 3mm;border-radius:2mm}.box h3{margin:0 0 .6mm;font-size:9.4pt}
+  .box--big{flex:2.1}.box--table{flex:none}
+  .box .lines,.box--big .lines{flex:1;height:auto;min-height:0}.box .lines i{height:7.2mm}
+  .box table{font-size:9.4pt}.box :is(td,tbody th){height:7.6mm}
+  .answer{font-size:12.5pt;padding:2.4mm 4mm}
+  .plan,.plan table{font-size:9.6pt;line-height:1.42}.plan :is(td,th){padding-block:1.5mm}.plan .expect{margin:.8mm 0 0}.plan .facts{padding:1.6mm 0;gap:1mm 8mm}.plan .sheet-head{margin-bottom:3.5mm}
+}
+.hash{font-family:Consolas,Menlo,monospace;font-size:.76rem;overflow-wrap:anywhere}
